@@ -1,25 +1,12 @@
-# 🎈 Blank app template
+# First-attempt failure dashboard
 
-A simple Streamlit app template for you to modify!
+A Streamlit dashboard for the supplied `metrics.csv` file. It shows the overall failure rate, location rankings, and daily rates.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Run locally
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```sh
+uv sync
+uv run streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
-
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+The app reads `data/metrics.csv` relative to `streamlit_app.py`.
