@@ -9,7 +9,7 @@ DATA_FILE = Path(__file__).parent / "data" / "metrics.csv"
 
 st.set_page_config(page_title="First-attempt failure dashboard", layout="wide")
 st.title("First-attempt failure dashboard")
-st.caption("Failure rates from metrics.csv. All values are percentages.")
+st.caption("By Manha Alom, Merik Zhang, and William McGonagle")
 
 
 @st.cache_data
