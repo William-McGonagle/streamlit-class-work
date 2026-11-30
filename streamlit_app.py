@@ -40,7 +40,8 @@ if not kpis or not ranking or not trend:
     st.stop()
 
 st.sidebar.header("Explore the charts")
-top_n = st.sidebar.slider("Depots shown", 1, len(ranking), len(ranking))
+depot_names = [row["label"] for row in ranking]
+selected_depots = st.sidebar.multiselect("Depots", depot_names, default=depot_names)
 selected_dates = st.sidebar.date_input(
     "Tight-window trend dates",
     value=(trend[0]["date"], trend[-1]["date"]),
@@ -59,11 +60,14 @@ with right:
     st.metric("Top two depots' share of redeliveries", f"{top_two_share:.1f}%")
 
 st.subheader("Redelivery attempts by depot")
-shown_depots = ranking[:top_n]
-st.bar_chart(shown_depots, x="label", y="value", x_label="Depot", y_label="Redelivery attempts")
-focused_depot = st.selectbox("Inspect a depot", [row["label"] for row in shown_depots])
-focused_count = next(row["value"] for row in shown_depots if row["label"] == focused_depot)
-st.caption(f"{focused_depot}: {focused_count:,.0f} redelivery attempts")
+shown_depots = [row for row in ranking if row["label"] in selected_depots]
+if shown_depots:
+    st.bar_chart(shown_depots, x="label", y="value", x_label="Depot", y_label="Redelivery attempts")
+    focused_depot = st.selectbox("Inspect a depot", [row["label"] for row in shown_depots])
+    focused_count = next(row["value"] for row in shown_depots if row["label"] == focused_depot)
+    st.caption(f"{focused_depot}: {focused_count:,.0f} redelivery attempts")
+else:
+    st.info("Select at least one depot to view this chart.")
 
 st.subheader("Daily failure rate for tight delivery windows")
 st.caption("Tight windows are 2 hours or less. The date control applies to this chart only.")
