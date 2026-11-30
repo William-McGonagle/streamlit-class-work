@@ -1,0 +1,2224 @@
+promised_date,depot_id,depot_name,customer_type,window_hours,failure_reason,first_attempts,failed_first_attempts,redelivery_attempts
+2026-03-02,D01,DC Northeast Hub,business,2,delivered,5,0,0
+2026-03-02,D01,DC Northeast Hub,residential,2,address_issue,1,1,1
+2026-03-02,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-02,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-02,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-02,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-02,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-02,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-02,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-02,D01,DC Northeast Hub,residential,3,not_home,2,2,2
+2026-03-02,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-02,D01,DC Northeast Hub,business,4,delivered,12,0,0
+2026-03-02,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-02,D01,DC Northeast Hub,residential,4,delivered,11,0,0
+2026-03-02,D02,Arlington Crystal City,business,2,access_code,1,1,1
+2026-03-02,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-02,D02,Arlington Crystal City,residential,2,access_code,1,1,1
+2026-03-02,D02,Arlington Crystal City,residential,2,address_issue,2,2,2
+2026-03-02,D02,Arlington Crystal City,residential,2,delivered,2,0,0
+2026-03-02,D02,Arlington Crystal City,business,3,delivered,9,0,0
+2026-03-02,D02,Arlington Crystal City,residential,3,delivered,6,0,0
+2026-03-02,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-02,D02,Arlington Crystal City,business,4,damaged_refused,1,1,2
+2026-03-02,D02,Arlington Crystal City,business,4,delivered,11,0,0
+2026-03-02,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-02,D02,Arlington Crystal City,residential,4,delivered,10,0,0
+2026-03-02,D03,Alexandria Eisenhower,business,2,access_code,1,1,2
+2026-03-02,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,2,delivered,6,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,2,not_home,4,4,5
+2026-03-02,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-02,D03,Alexandria Eisenhower,business,4,address_issue,1,1,1
+2026-03-02,D03,Alexandria Eisenhower,business,4,delivered,13,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,4,delivered,10,0,0
+2026-03-02,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-02,D03,Alexandria Eisenhower,residential,4,weather,1,1,1
+2026-03-02,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-02,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-02,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-02,D04,Silver Spring Station,residential,3,access_code,1,1,1
+2026-03-02,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-02,D04,Silver Spring Station,residential,3,not_home,1,1,2
+2026-03-02,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-02,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-02,D04,Silver Spring Station,business,4,not_home,1,1,2
+2026-03-02,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-02,D04,Silver Spring Station,residential,4,delivered,20,0,0
+2026-03-02,D04,Silver Spring Station,residential,4,not_home,3,3,3
+2026-03-02,D05,Tysons Fairfax Center,business,2,address_issue,1,1,1
+2026-03-02,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-02,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-02,D05,Tysons Fairfax Center,business,3,access_code,1,1,2
+2026-03-02,D05,Tysons Fairfax Center,business,3,address_issue,1,1,1
+2026-03-02,D05,Tysons Fairfax Center,business,3,delivered,9,0,0
+2026-03-02,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-02,D05,Tysons Fairfax Center,business,4,delivered,11,0,0
+2026-03-02,D05,Tysons Fairfax Center,residential,4,access_code,1,1,1
+2026-03-02,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-02,D05,Tysons Fairfax Center,residential,4,delivered,13,0,0
+2026-03-02,D06,Hyattsville PG Hub,business,2,delivered,4,0,0
+2026-03-02,D06,Hyattsville PG Hub,business,2,not_home,1,1,1
+2026-03-02,D06,Hyattsville PG Hub,residential,2,damaged_refused,3,3,3
+2026-03-02,D06,Hyattsville PG Hub,residential,2,delivered,2,0,0
+2026-03-02,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-02,D06,Hyattsville PG Hub,business,3,delivered,7,0,0
+2026-03-02,D06,Hyattsville PG Hub,business,3,not_home,1,1,1
+2026-03-02,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-02,D06,Hyattsville PG Hub,residential,3,delivered,4,0,0
+2026-03-02,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-02,D06,Hyattsville PG Hub,business,4,delivered,8,0,0
+2026-03-02,D06,Hyattsville PG Hub,residential,4,delivered,10,0,0
+2026-03-02,D06,Hyattsville PG Hub,residential,4,not_home,2,2,3
+2026-03-03,D01,DC Northeast Hub,business,2,access_code,1,1,1
+2026-03-03,D01,DC Northeast Hub,business,2,delivered,4,0,0
+2026-03-03,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-03,D01,DC Northeast Hub,residential,2,weather,1,1,1
+2026-03-03,D01,DC Northeast Hub,business,3,delivered,9,0,0
+2026-03-03,D01,DC Northeast Hub,residential,3,damaged_refused,1,1,1
+2026-03-03,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-03,D01,DC Northeast Hub,residential,3,not_home,2,2,3
+2026-03-03,D01,DC Northeast Hub,business,4,delivered,7,0,0
+2026-03-03,D01,DC Northeast Hub,residential,4,access_code,1,1,1
+2026-03-03,D01,DC Northeast Hub,residential,4,delivered,11,0,0
+2026-03-03,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-03,D02,Arlington Crystal City,business,2,delivered,2,0,0
+2026-03-03,D02,Arlington Crystal City,residential,2,access_code,1,1,1
+2026-03-03,D02,Arlington Crystal City,residential,2,weather,1,1,1
+2026-03-03,D02,Arlington Crystal City,business,3,address_issue,1,1,2
+2026-03-03,D02,Arlington Crystal City,business,3,delivered,7,0,0
+2026-03-03,D02,Arlington Crystal City,residential,3,damaged_refused,1,1,2
+2026-03-03,D02,Arlington Crystal City,residential,3,delivered,10,0,0
+2026-03-03,D02,Arlington Crystal City,business,4,delivered,9,0,0
+2026-03-03,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-03,D02,Arlington Crystal City,residential,4,delivered,16,0,0
+2026-03-03,D03,Alexandria Eisenhower,business,2,damaged_refused,1,1,1
+2026-03-03,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-03,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-03,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-03,D03,Alexandria Eisenhower,business,3,delivered,12,0,0
+2026-03-03,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-03,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-03,D03,Alexandria Eisenhower,residential,3,not_home,4,4,6
+2026-03-03,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-03,D03,Alexandria Eisenhower,business,4,delivered,13,0,0
+2026-03-03,D03,Alexandria Eisenhower,business,4,not_home,3,3,3
+2026-03-03,D03,Alexandria Eisenhower,residential,4,damaged_refused,1,1,1
+2026-03-03,D03,Alexandria Eisenhower,residential,4,delivered,10,0,0
+2026-03-03,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-03,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-03,D04,Silver Spring Station,residential,2,access_code,1,1,1
+2026-03-03,D04,Silver Spring Station,residential,2,delivered,10,0,0
+2026-03-03,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-03,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-03,D04,Silver Spring Station,residential,3,delivered,12,0,0
+2026-03-03,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-03,D04,Silver Spring Station,residential,3,weather,1,1,1
+2026-03-03,D04,Silver Spring Station,business,4,delivered,9,0,0
+2026-03-03,D04,Silver Spring Station,residential,4,delivered,13,0,0
+2026-03-03,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-03,D05,Tysons Fairfax Center,business,2,delivered,4,0,0
+2026-03-03,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-03,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-03,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-03,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-03,D05,Tysons Fairfax Center,business,3,delivered,6,0,0
+2026-03-03,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-03,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-03,D05,Tysons Fairfax Center,business,4,address_issue,1,1,1
+2026-03-03,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-03,D05,Tysons Fairfax Center,residential,4,address_issue,2,2,2
+2026-03-03,D05,Tysons Fairfax Center,residential,4,delivered,11,0,0
+2026-03-03,D05,Tysons Fairfax Center,residential,4,not_home,1,1,2
+2026-03-03,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-03,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-03,D06,Hyattsville PG Hub,business,3,delivered,2,0,0
+2026-03-03,D06,Hyattsville PG Hub,residential,3,delivered,6,0,0
+2026-03-03,D06,Hyattsville PG Hub,residential,3,not_home,3,3,3
+2026-03-03,D06,Hyattsville PG Hub,business,4,delivered,12,0,0
+2026-03-03,D06,Hyattsville PG Hub,business,4,not_home,1,1,1
+2026-03-03,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-03,D06,Hyattsville PG Hub,residential,4,damaged_refused,2,2,3
+2026-03-03,D06,Hyattsville PG Hub,residential,4,delivered,13,0,0
+2026-03-03,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,2,access_code,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,2,address_issue,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,2,delivered,5,0,0
+2026-03-04,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-04,D01,DC Northeast Hub,residential,2,weather,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,3,delivered,11,0,0
+2026-03-04,D01,DC Northeast Hub,residential,3,delivered,9,0,0
+2026-03-04,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-04,D01,DC Northeast Hub,business,4,delivered,8,0,0
+2026-03-04,D01,DC Northeast Hub,residential,4,access_code,1,1,1
+2026-03-04,D01,DC Northeast Hub,residential,4,delivered,13,0,0
+2026-03-04,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-04,D02,Arlington Crystal City,business,2,damaged_refused,1,1,1
+2026-03-04,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-04,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-04,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-04,D02,Arlington Crystal City,business,3,delivered,9,0,0
+2026-03-04,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-04,D02,Arlington Crystal City,business,4,delivered,12,0,0
+2026-03-04,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-04,D02,Arlington Crystal City,residential,4,delivered,7,0,0
+2026-03-04,D03,Alexandria Eisenhower,business,2,access_code,2,2,3
+2026-03-04,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-04,D03,Alexandria Eisenhower,residential,2,access_code,1,1,1
+2026-03-04,D03,Alexandria Eisenhower,residential,2,damaged_refused,1,1,1
+2026-03-04,D03,Alexandria Eisenhower,residential,2,not_home,1,1,2
+2026-03-04,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-04,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-04,D03,Alexandria Eisenhower,residential,3,address_issue,2,2,2
+2026-03-04,D03,Alexandria Eisenhower,residential,3,delivered,9,0,0
+2026-03-04,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-04,D03,Alexandria Eisenhower,business,4,delivered,10,0,0
+2026-03-04,D03,Alexandria Eisenhower,residential,4,delivered,14,0,0
+2026-03-04,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-04,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-04,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-04,D04,Silver Spring Station,business,3,delivered,2,0,0
+2026-03-04,D04,Silver Spring Station,residential,3,delivered,11,0,0
+2026-03-04,D04,Silver Spring Station,residential,3,not_home,3,3,3
+2026-03-04,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-04,D04,Silver Spring Station,business,4,delivered,7,0,0
+2026-03-04,D04,Silver Spring Station,residential,4,delivered,14,0,0
+2026-03-04,D05,Tysons Fairfax Center,business,2,access_code,2,2,2
+2026-03-04,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-04,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-04,D05,Tysons Fairfax Center,residential,2,damaged_refused,1,1,1
+2026-03-04,D05,Tysons Fairfax Center,residential,2,delivered,4,0,0
+2026-03-04,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-04,D05,Tysons Fairfax Center,business,3,delivered,8,0,0
+2026-03-04,D05,Tysons Fairfax Center,business,3,not_home,2,2,2
+2026-03-04,D05,Tysons Fairfax Center,residential,3,damaged_refused,1,1,2
+2026-03-04,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-04,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-04,D05,Tysons Fairfax Center,residential,3,weather,1,1,1
+2026-03-04,D05,Tysons Fairfax Center,business,4,access_code,2,2,2
+2026-03-04,D05,Tysons Fairfax Center,business,4,address_issue,1,1,2
+2026-03-04,D05,Tysons Fairfax Center,business,4,delivered,15,0,0
+2026-03-04,D05,Tysons Fairfax Center,residential,4,damaged_refused,1,1,2
+2026-03-04,D05,Tysons Fairfax Center,residential,4,delivered,10,0,0
+2026-03-04,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-04,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-04,D06,Hyattsville PG Hub,residential,2,access_code,1,1,1
+2026-03-04,D06,Hyattsville PG Hub,residential,2,address_issue,3,3,3
+2026-03-04,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-04,D06,Hyattsville PG Hub,business,3,delivered,7,0,0
+2026-03-04,D06,Hyattsville PG Hub,residential,3,delivered,11,0,0
+2026-03-04,D06,Hyattsville PG Hub,residential,3,not_home,3,3,3
+2026-03-04,D06,Hyattsville PG Hub,business,4,delivered,10,0,0
+2026-03-04,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-04,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-04,D06,Hyattsville PG Hub,residential,4,delivered,8,0,0
+2026-03-04,D06,Hyattsville PG Hub,residential,4,not_home,1,1,2
+2026-03-05,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-05,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-05,D01,DC Northeast Hub,business,3,delivered,5,0,0
+2026-03-05,D01,DC Northeast Hub,residential,3,delivered,12,0,0
+2026-03-05,D01,DC Northeast Hub,residential,3,not_home,5,5,6
+2026-03-05,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-05,D01,DC Northeast Hub,business,4,delivered,14,0,0
+2026-03-05,D01,DC Northeast Hub,residential,4,delivered,11,0,0
+2026-03-05,D02,Arlington Crystal City,business,2,delivered,5,0,0
+2026-03-05,D02,Arlington Crystal City,residential,2,damaged_refused,1,1,2
+2026-03-05,D02,Arlington Crystal City,residential,2,delivered,1,0,0
+2026-03-05,D02,Arlington Crystal City,business,3,delivered,8,0,0
+2026-03-05,D02,Arlington Crystal City,residential,3,delivered,7,0,0
+2026-03-05,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-05,D02,Arlington Crystal City,business,4,delivered,6,0,0
+2026-03-05,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-05,D02,Arlington Crystal City,residential,4,delivered,17,0,0
+2026-03-05,D02,Arlington Crystal City,residential,4,not_home,1,1,2
+2026-03-05,D03,Alexandria Eisenhower,business,2,access_code,2,2,3
+2026-03-05,D03,Alexandria Eisenhower,business,2,delivered,4,0,0
+2026-03-05,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-05,D03,Alexandria Eisenhower,business,3,access_code,1,1,2
+2026-03-05,D03,Alexandria Eisenhower,business,3,delivered,6,0,0
+2026-03-05,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-05,D03,Alexandria Eisenhower,residential,3,delivered,11,0,0
+2026-03-05,D03,Alexandria Eisenhower,residential,3,not_home,2,2,2
+2026-03-05,D03,Alexandria Eisenhower,business,4,access_code,1,1,2
+2026-03-05,D03,Alexandria Eisenhower,business,4,damaged_refused,1,1,1
+2026-03-05,D03,Alexandria Eisenhower,business,4,delivered,10,0,0
+2026-03-05,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-05,D03,Alexandria Eisenhower,residential,4,delivered,13,0,0
+2026-03-05,D03,Alexandria Eisenhower,residential,4,not_home,4,4,5
+2026-03-05,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-05,D04,Silver Spring Station,residential,2,damaged_refused,1,1,1
+2026-03-05,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-05,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-05,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-05,D04,Silver Spring Station,residential,3,delivered,11,0,0
+2026-03-05,D04,Silver Spring Station,business,4,damaged_refused,1,1,1
+2026-03-05,D04,Silver Spring Station,business,4,delivered,1,0,0
+2026-03-05,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-05,D04,Silver Spring Station,residential,4,delivered,19,0,0
+2026-03-05,D04,Silver Spring Station,residential,4,weather,1,1,1
+2026-03-05,D05,Tysons Fairfax Center,business,2,delivered,4,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-05,D05,Tysons Fairfax Center,business,3,delivered,11,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-05,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,3,not_home,2,2,3
+2026-03-05,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,1
+2026-03-05,D05,Tysons Fairfax Center,business,4,delivered,13,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,4,delivered,10,0,0
+2026-03-05,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-05,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-05,D06,Hyattsville PG Hub,business,2,address_issue,1,1,1
+2026-03-05,D06,Hyattsville PG Hub,business,2,delivered,2,0,0
+2026-03-05,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-05,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-05,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-05,D06,Hyattsville PG Hub,residential,3,delivered,6,0,0
+2026-03-05,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-05,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-05,D06,Hyattsville PG Hub,residential,4,delivered,20,0,0
+2026-03-06,D01,DC Northeast Hub,business,2,delivered,2,0,0
+2026-03-06,D01,DC Northeast Hub,residential,2,delivered,4,0,0
+2026-03-06,D01,DC Northeast Hub,residential,2,not_home,2,2,2
+2026-03-06,D01,DC Northeast Hub,business,3,damaged_refused,1,1,1
+2026-03-06,D01,DC Northeast Hub,business,3,delivered,10,0,0
+2026-03-06,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-06,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-06,D01,DC Northeast Hub,residential,3,delivered,14,0,0
+2026-03-06,D01,DC Northeast Hub,business,4,access_code,2,2,3
+2026-03-06,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-06,D01,DC Northeast Hub,business,4,delivered,7,0,0
+2026-03-06,D01,DC Northeast Hub,residential,4,delivered,6,0,0
+2026-03-06,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-06,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-06,D02,Arlington Crystal City,residential,2,access_code,1,1,2
+2026-03-06,D02,Arlington Crystal City,residential,2,address_issue,1,1,2
+2026-03-06,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-06,D02,Arlington Crystal City,residential,2,not_home,2,2,2
+2026-03-06,D02,Arlington Crystal City,business,3,delivered,12,0,0
+2026-03-06,D02,Arlington Crystal City,residential,3,delivered,4,0,0
+2026-03-06,D02,Arlington Crystal City,residential,3,not_home,2,2,2
+2026-03-06,D02,Arlington Crystal City,business,4,delivered,10,0,0
+2026-03-06,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-06,D02,Arlington Crystal City,residential,4,delivered,14,0,0
+2026-03-06,D02,Arlington Crystal City,residential,4,not_home,2,2,3
+2026-03-06,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-06,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-06,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,1
+2026-03-06,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-06,D03,Alexandria Eisenhower,business,3,access_code,2,2,2
+2026-03-06,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-06,D03,Alexandria Eisenhower,residential,3,address_issue,1,1,2
+2026-03-06,D03,Alexandria Eisenhower,residential,3,delivered,6,0,0
+2026-03-06,D03,Alexandria Eisenhower,business,4,address_issue,1,1,2
+2026-03-06,D03,Alexandria Eisenhower,business,4,delivered,12,0,0
+2026-03-06,D03,Alexandria Eisenhower,residential,4,damaged_refused,1,1,1
+2026-03-06,D03,Alexandria Eisenhower,residential,4,delivered,15,0,0
+2026-03-06,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-06,D04,Silver Spring Station,business,2,address_issue,1,1,1
+2026-03-06,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-06,D04,Silver Spring Station,residential,2,weather,1,1,1
+2026-03-06,D04,Silver Spring Station,business,3,delivered,2,0,0
+2026-03-06,D04,Silver Spring Station,residential,3,delivered,14,0,0
+2026-03-06,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-06,D04,Silver Spring Station,business,4,not_home,1,1,1
+2026-03-06,D04,Silver Spring Station,residential,4,damaged_refused,1,1,1
+2026-03-06,D04,Silver Spring Station,residential,4,delivered,19,0,0
+2026-03-06,D04,Silver Spring Station,residential,4,not_home,3,3,4
+2026-03-06,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-06,D05,Tysons Fairfax Center,residential,2,access_code,1,1,1
+2026-03-06,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-06,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-06,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-06,D05,Tysons Fairfax Center,business,3,delivered,14,0,0
+2026-03-06,D05,Tysons Fairfax Center,residential,3,delivered,5,0,0
+2026-03-06,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-06,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-06,D05,Tysons Fairfax Center,residential,4,delivered,9,0,0
+2026-03-06,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-06,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-06,D06,Hyattsville PG Hub,business,2,damaged_refused,1,1,2
+2026-03-06,D06,Hyattsville PG Hub,business,2,delivered,2,0,0
+2026-03-06,D06,Hyattsville PG Hub,residential,2,delivered,2,0,0
+2026-03-06,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-06,D06,Hyattsville PG Hub,residential,2,weather,1,1,1
+2026-03-06,D06,Hyattsville PG Hub,business,3,delivered,4,0,0
+2026-03-06,D06,Hyattsville PG Hub,business,3,not_home,1,1,1
+2026-03-06,D06,Hyattsville PG Hub,residential,3,delivered,10,0,0
+2026-03-06,D06,Hyattsville PG Hub,residential,3,not_home,1,1,2
+2026-03-06,D06,Hyattsville PG Hub,business,4,access_code,1,1,2
+2026-03-06,D06,Hyattsville PG Hub,business,4,address_issue,1,1,2
+2026-03-06,D06,Hyattsville PG Hub,business,4,delivered,13,0,0
+2026-03-06,D06,Hyattsville PG Hub,residential,4,damaged_refused,1,1,1
+2026-03-06,D06,Hyattsville PG Hub,residential,4,delivered,11,0,0
+2026-03-06,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-07,D01,DC Northeast Hub,business,2,delivered,4,0,0
+2026-03-07,D01,DC Northeast Hub,residential,2,access_code,1,1,2
+2026-03-07,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-07,D01,DC Northeast Hub,residential,2,not_home,2,2,2
+2026-03-07,D01,DC Northeast Hub,business,3,access_code,2,2,2
+2026-03-07,D01,DC Northeast Hub,business,3,delivered,7,0,0
+2026-03-07,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-07,D01,DC Northeast Hub,residential,3,delivered,7,0,0
+2026-03-07,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-07,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-07,D01,DC Northeast Hub,business,4,delivered,13,0,0
+2026-03-07,D01,DC Northeast Hub,residential,4,delivered,9,0,0
+2026-03-07,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-07,D02,Arlington Crystal City,business,2,delivered,3,0,0
+2026-03-07,D02,Arlington Crystal City,residential,2,delivered,6,0,0
+2026-03-07,D02,Arlington Crystal City,residential,2,not_home,2,2,2
+2026-03-07,D02,Arlington Crystal City,business,3,delivered,6,0,0
+2026-03-07,D02,Arlington Crystal City,residential,3,delivered,5,0,0
+2026-03-07,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-07,D02,Arlington Crystal City,business,4,delivered,6,0,0
+2026-03-07,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-07,D02,Arlington Crystal City,residential,4,delivered,16,0,0
+2026-03-07,D02,Arlington Crystal City,residential,4,not_home,6,6,6
+2026-03-07,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-07,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-07,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-07,D03,Alexandria Eisenhower,residential,2,weather,1,1,1
+2026-03-07,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-07,D03,Alexandria Eisenhower,residential,3,delivered,10,0,0
+2026-03-07,D03,Alexandria Eisenhower,residential,3,not_home,5,5,5
+2026-03-07,D03,Alexandria Eisenhower,business,4,address_issue,2,2,3
+2026-03-07,D03,Alexandria Eisenhower,business,4,delivered,9,0,0
+2026-03-07,D03,Alexandria Eisenhower,residential,4,delivered,16,0,0
+2026-03-07,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-07,D04,Silver Spring Station,business,3,access_code,1,1,2
+2026-03-07,D04,Silver Spring Station,business,3,delivered,8,0,0
+2026-03-07,D04,Silver Spring Station,residential,3,access_code,1,1,1
+2026-03-07,D04,Silver Spring Station,residential,3,delivered,2,0,0
+2026-03-07,D04,Silver Spring Station,residential,3,not_home,1,1,2
+2026-03-07,D04,Silver Spring Station,business,4,address_issue,1,1,1
+2026-03-07,D04,Silver Spring Station,business,4,delivered,6,0,0
+2026-03-07,D04,Silver Spring Station,residential,4,address_issue,1,1,2
+2026-03-07,D04,Silver Spring Station,residential,4,delivered,15,0,0
+2026-03-07,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-07,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-07,D05,Tysons Fairfax Center,business,2,delivered,1,0,0
+2026-03-07,D05,Tysons Fairfax Center,residential,2,damaged_refused,1,1,1
+2026-03-07,D05,Tysons Fairfax Center,residential,2,not_home,4,4,4
+2026-03-07,D05,Tysons Fairfax Center,business,3,damaged_refused,2,2,2
+2026-03-07,D05,Tysons Fairfax Center,business,3,delivered,8,0,0
+2026-03-07,D05,Tysons Fairfax Center,residential,3,delivered,6,0,0
+2026-03-07,D05,Tysons Fairfax Center,business,4,delivered,15,0,0
+2026-03-07,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-07,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-07,D05,Tysons Fairfax Center,residential,4,delivered,14,0,0
+2026-03-07,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,business,2,access_code,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-07,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,business,3,delivered,11,0,0
+2026-03-07,D06,Hyattsville PG Hub,residential,3,damaged_refused,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,residential,3,delivered,7,0,0
+2026-03-07,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,business,4,delivered,6,0,0
+2026-03-07,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-07,D06,Hyattsville PG Hub,residential,4,damaged_refused,1,1,2
+2026-03-07,D06,Hyattsville PG Hub,residential,4,delivered,12,0,0
+2026-03-08,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-08,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-08,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-08,D01,DC Northeast Hub,business,3,delivered,12,0,0
+2026-03-08,D01,DC Northeast Hub,residential,3,damaged_refused,1,1,2
+2026-03-08,D01,DC Northeast Hub,residential,3,delivered,3,0,0
+2026-03-08,D01,DC Northeast Hub,residential,3,not_home,3,3,4
+2026-03-08,D01,DC Northeast Hub,business,4,delivered,13,0,0
+2026-03-08,D01,DC Northeast Hub,residential,4,delivered,9,0,0
+2026-03-08,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-08,D01,DC Northeast Hub,residential,4,weather,1,1,2
+2026-03-08,D02,Arlington Crystal City,business,2,access_code,1,1,1
+2026-03-08,D02,Arlington Crystal City,business,2,delivered,4,0,0
+2026-03-08,D02,Arlington Crystal City,residential,2,delivered,5,0,0
+2026-03-08,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-08,D02,Arlington Crystal City,business,3,delivered,7,0,0
+2026-03-08,D02,Arlington Crystal City,residential,3,delivered,5,0,0
+2026-03-08,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-08,D02,Arlington Crystal City,business,4,delivered,4,0,0
+2026-03-08,D02,Arlington Crystal City,residential,4,damaged_refused,1,1,1
+2026-03-08,D02,Arlington Crystal City,residential,4,delivered,14,0,0
+2026-03-08,D03,Alexandria Eisenhower,business,2,access_code,1,1,2
+2026-03-08,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-08,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,2
+2026-03-08,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-08,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-08,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-08,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-08,D03,Alexandria Eisenhower,residential,3,address_issue,2,2,3
+2026-03-08,D03,Alexandria Eisenhower,residential,3,delivered,10,0,0
+2026-03-08,D03,Alexandria Eisenhower,business,4,address_issue,1,1,1
+2026-03-08,D03,Alexandria Eisenhower,business,4,delivered,5,0,0
+2026-03-08,D03,Alexandria Eisenhower,business,4,not_home,1,1,1
+2026-03-08,D03,Alexandria Eisenhower,business,4,weather,1,1,1
+2026-03-08,D03,Alexandria Eisenhower,residential,4,delivered,12,0,0
+2026-03-08,D03,Alexandria Eisenhower,residential,4,not_home,4,4,4
+2026-03-08,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-08,D04,Silver Spring Station,residential,2,access_code,1,1,2
+2026-03-08,D04,Silver Spring Station,residential,2,address_issue,1,1,2
+2026-03-08,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-08,D04,Silver Spring Station,residential,2,not_home,2,2,2
+2026-03-08,D04,Silver Spring Station,business,3,address_issue,1,1,1
+2026-03-08,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-08,D04,Silver Spring Station,residential,3,address_issue,1,1,2
+2026-03-08,D04,Silver Spring Station,residential,3,delivered,8,0,0
+2026-03-08,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-08,D04,Silver Spring Station,business,4,delivered,9,0,0
+2026-03-08,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-08,D04,Silver Spring Station,residential,4,delivered,15,0,0
+2026-03-08,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-08,D05,Tysons Fairfax Center,residential,2,damaged_refused,1,1,1
+2026-03-08,D05,Tysons Fairfax Center,residential,2,delivered,6,0,0
+2026-03-08,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-08,D05,Tysons Fairfax Center,business,3,address_issue,1,1,2
+2026-03-08,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-08,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-08,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,2
+2026-03-08,D05,Tysons Fairfax Center,residential,3,delivered,2,0,0
+2026-03-08,D05,Tysons Fairfax Center,business,4,access_code,1,1,2
+2026-03-08,D05,Tysons Fairfax Center,business,4,delivered,16,0,0
+2026-03-08,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,2
+2026-03-08,D05,Tysons Fairfax Center,residential,4,delivered,10,0,0
+2026-03-08,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-08,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-08,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-08,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-08,D06,Hyattsville PG Hub,business,3,address_issue,1,1,2
+2026-03-08,D06,Hyattsville PG Hub,business,3,delivered,3,0,0
+2026-03-08,D06,Hyattsville PG Hub,business,3,weather,1,1,1
+2026-03-08,D06,Hyattsville PG Hub,residential,3,delivered,5,0,0
+2026-03-08,D06,Hyattsville PG Hub,residential,3,not_home,2,2,2
+2026-03-08,D06,Hyattsville PG Hub,business,4,access_code,1,1,2
+2026-03-08,D06,Hyattsville PG Hub,business,4,delivered,10,0,0
+2026-03-08,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-08,D06,Hyattsville PG Hub,residential,4,delivered,13,0,0
+2026-03-09,D01,DC Northeast Hub,business,2,access_code,1,1,1
+2026-03-09,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-09,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-09,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-09,D01,DC Northeast Hub,residential,3,delivered,3,0,0
+2026-03-09,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-09,D01,DC Northeast Hub,business,4,delivered,14,0,0
+2026-03-09,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-09,D01,DC Northeast Hub,residential,4,delivered,14,0,0
+2026-03-09,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-09,D02,Arlington Crystal City,business,2,delivered,5,0,0
+2026-03-09,D02,Arlington Crystal City,residential,2,access_code,1,1,1
+2026-03-09,D02,Arlington Crystal City,residential,2,delivered,1,0,0
+2026-03-09,D02,Arlington Crystal City,residential,2,not_home,2,2,2
+2026-03-09,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-09,D02,Arlington Crystal City,business,3,damaged_refused,1,1,1
+2026-03-09,D02,Arlington Crystal City,business,3,delivered,3,0,0
+2026-03-09,D02,Arlington Crystal City,residential,3,delivered,9,0,0
+2026-03-09,D02,Arlington Crystal City,business,4,access_code,1,1,1
+2026-03-09,D02,Arlington Crystal City,business,4,delivered,8,0,0
+2026-03-09,D02,Arlington Crystal City,residential,4,delivered,20,0,0
+2026-03-09,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-09,D03,Alexandria Eisenhower,business,2,access_code,1,1,2
+2026-03-09,D03,Alexandria Eisenhower,business,2,address_issue,1,1,2
+2026-03-09,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-09,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-09,D03,Alexandria Eisenhower,residential,2,not_home,1,1,2
+2026-03-09,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-09,D03,Alexandria Eisenhower,residential,3,address_issue,1,1,1
+2026-03-09,D03,Alexandria Eisenhower,residential,3,delivered,8,0,0
+2026-03-09,D03,Alexandria Eisenhower,residential,3,not_home,4,4,4
+2026-03-09,D03,Alexandria Eisenhower,business,4,delivered,12,0,0
+2026-03-09,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-09,D03,Alexandria Eisenhower,residential,4,delivered,12,0,0
+2026-03-09,D04,Silver Spring Station,residential,2,delivered,8,0,0
+2026-03-09,D04,Silver Spring Station,residential,2,not_home,3,3,3
+2026-03-09,D04,Silver Spring Station,residential,2,weather,1,1,1
+2026-03-09,D04,Silver Spring Station,business,3,delivered,10,0,0
+2026-03-09,D04,Silver Spring Station,residential,3,delivered,10,0,0
+2026-03-09,D04,Silver Spring Station,business,4,delivered,11,0,0
+2026-03-09,D04,Silver Spring Station,residential,4,delivered,12,0,0
+2026-03-09,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-09,D05,Tysons Fairfax Center,business,2,delivered,4,0,0
+2026-03-09,D05,Tysons Fairfax Center,business,2,weather,1,1,1
+2026-03-09,D05,Tysons Fairfax Center,business,3,damaged_refused,1,1,1
+2026-03-09,D05,Tysons Fairfax Center,business,3,delivered,12,0,0
+2026-03-09,D05,Tysons Fairfax Center,residential,3,delivered,7,0,0
+2026-03-09,D05,Tysons Fairfax Center,residential,3,not_home,3,3,3
+2026-03-09,D05,Tysons Fairfax Center,business,4,access_code,3,3,3
+2026-03-09,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,2
+2026-03-09,D05,Tysons Fairfax Center,business,4,delivered,13,0,0
+2026-03-09,D05,Tysons Fairfax Center,residential,4,delivered,6,0,0
+2026-03-09,D05,Tysons Fairfax Center,residential,4,not_home,2,2,3
+2026-03-09,D06,Hyattsville PG Hub,business,2,delivered,3,0,0
+2026-03-09,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,1
+2026-03-09,D06,Hyattsville PG Hub,residential,2,delivered,5,0,0
+2026-03-09,D06,Hyattsville PG Hub,business,3,access_code,1,1,2
+2026-03-09,D06,Hyattsville PG Hub,business,3,address_issue,1,1,1
+2026-03-09,D06,Hyattsville PG Hub,business,3,delivered,5,0,0
+2026-03-09,D06,Hyattsville PG Hub,residential,3,delivered,8,0,0
+2026-03-09,D06,Hyattsville PG Hub,residential,3,not_home,2,2,3
+2026-03-09,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-09,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-09,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-09,D06,Hyattsville PG Hub,residential,4,delivered,22,0,0
+2026-03-10,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-10,D01,DC Northeast Hub,residential,2,damaged_refused,1,1,2
+2026-03-10,D01,DC Northeast Hub,residential,2,delivered,5,0,0
+2026-03-10,D01,DC Northeast Hub,business,3,delivered,7,0,0
+2026-03-10,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-10,D01,DC Northeast Hub,residential,3,delivered,7,0,0
+2026-03-10,D01,DC Northeast Hub,residential,3,not_home,1,1,2
+2026-03-10,D01,DC Northeast Hub,business,4,access_code,1,1,2
+2026-03-10,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-10,D01,DC Northeast Hub,business,4,delivered,15,0,0
+2026-03-10,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-10,D01,DC Northeast Hub,residential,4,delivered,8,0,0
+2026-03-10,D02,Arlington Crystal City,business,2,address_issue,1,1,1
+2026-03-10,D02,Arlington Crystal City,business,2,delivered,3,0,0
+2026-03-10,D02,Arlington Crystal City,residential,2,access_code,1,1,1
+2026-03-10,D02,Arlington Crystal City,residential,2,damaged_refused,2,2,2
+2026-03-10,D02,Arlington Crystal City,residential,2,delivered,5,0,0
+2026-03-10,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-10,D02,Arlington Crystal City,business,3,delivered,6,0,0
+2026-03-10,D02,Arlington Crystal City,residential,3,address_issue,1,1,1
+2026-03-10,D02,Arlington Crystal City,residential,3,delivered,7,0,0
+2026-03-10,D02,Arlington Crystal City,residential,3,not_home,2,2,2
+2026-03-10,D02,Arlington Crystal City,residential,3,weather,1,1,1
+2026-03-10,D02,Arlington Crystal City,business,4,delivered,12,0,0
+2026-03-10,D02,Arlington Crystal City,residential,4,delivered,8,0,0
+2026-03-10,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-10,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,business,2,delivered,3,0,0
+2026-03-10,D03,Alexandria Eisenhower,residential,2,access_code,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-10,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,residential,2,weather,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,business,3,delivered,2,0,0
+2026-03-10,D03,Alexandria Eisenhower,residential,3,delivered,12,0,0
+2026-03-10,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-10,D03,Alexandria Eisenhower,business,4,delivered,9,0,0
+2026-03-10,D03,Alexandria Eisenhower,residential,4,delivered,9,0,0
+2026-03-10,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-10,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-10,D04,Silver Spring Station,business,3,access_code,2,2,2
+2026-03-10,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-10,D04,Silver Spring Station,business,3,not_home,1,1,1
+2026-03-10,D04,Silver Spring Station,residential,3,delivered,9,0,0
+2026-03-10,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-10,D04,Silver Spring Station,business,4,delivered,6,0,0
+2026-03-10,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-10,D04,Silver Spring Station,residential,4,delivered,14,0,0
+2026-03-10,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-10,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-10,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-10,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-10,D05,Tysons Fairfax Center,business,3,address_issue,1,1,1
+2026-03-10,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-10,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-10,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-10,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-10,D05,Tysons Fairfax Center,business,4,delivered,15,0,0
+2026-03-10,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-10,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-10,D05,Tysons Fairfax Center,residential,4,delivered,11,0,0
+2026-03-10,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-10,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-10,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,1
+2026-03-10,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-10,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-10,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-10,D06,Hyattsville PG Hub,business,3,delivered,3,0,0
+2026-03-10,D06,Hyattsville PG Hub,residential,3,damaged_refused,2,2,2
+2026-03-10,D06,Hyattsville PG Hub,residential,3,delivered,5,0,0
+2026-03-10,D06,Hyattsville PG Hub,business,4,access_code,2,2,4
+2026-03-10,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-10,D06,Hyattsville PG Hub,residential,4,delivered,14,0,0
+2026-03-11,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-11,D01,DC Northeast Hub,residential,2,address_issue,1,1,1
+2026-03-11,D01,DC Northeast Hub,residential,2,delivered,6,0,0
+2026-03-11,D01,DC Northeast Hub,residential,2,not_home,2,2,2
+2026-03-11,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-11,D01,DC Northeast Hub,residential,3,access_code,1,1,1
+2026-03-11,D01,DC Northeast Hub,residential,3,address_issue,1,1,2
+2026-03-11,D01,DC Northeast Hub,residential,3,delivered,3,0,0
+2026-03-11,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-11,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-11,D01,DC Northeast Hub,business,4,delivered,9,0,0
+2026-03-11,D01,DC Northeast Hub,residential,4,delivered,9,0,0
+2026-03-11,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-11,D02,Arlington Crystal City,residential,2,damaged_refused,1,1,1
+2026-03-11,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-11,D02,Arlington Crystal City,business,3,delivered,11,0,0
+2026-03-11,D02,Arlington Crystal City,residential,3,access_code,1,1,1
+2026-03-11,D02,Arlington Crystal City,residential,3,damaged_refused,1,1,1
+2026-03-11,D02,Arlington Crystal City,residential,3,delivered,7,0,0
+2026-03-11,D02,Arlington Crystal City,business,4,delivered,12,0,0
+2026-03-11,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-11,D02,Arlington Crystal City,residential,4,delivered,11,0,0
+2026-03-11,D02,Arlington Crystal City,residential,4,not_home,3,3,3
+2026-03-11,D02,Arlington Crystal City,residential,4,weather,1,1,1
+2026-03-11,D03,Alexandria Eisenhower,business,2,delivered,5,0,0
+2026-03-11,D03,Alexandria Eisenhower,business,2,not_home,1,1,1
+2026-03-11,D03,Alexandria Eisenhower,residential,2,not_home,5,5,5
+2026-03-11,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-11,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-11,D03,Alexandria Eisenhower,residential,3,delivered,4,0,0
+2026-03-11,D03,Alexandria Eisenhower,business,4,address_issue,1,1,2
+2026-03-11,D03,Alexandria Eisenhower,business,4,delivered,11,0,0
+2026-03-11,D03,Alexandria Eisenhower,residential,4,delivered,14,0,0
+2026-03-11,D03,Alexandria Eisenhower,residential,4,not_home,1,1,2
+2026-03-11,D03,Alexandria Eisenhower,residential,4,weather,1,1,2
+2026-03-11,D04,Silver Spring Station,business,2,address_issue,1,1,1
+2026-03-11,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-11,D04,Silver Spring Station,residential,2,address_issue,2,2,2
+2026-03-11,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-11,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-11,D04,Silver Spring Station,business,3,delivered,2,0,0
+2026-03-11,D04,Silver Spring Station,residential,3,delivered,7,0,0
+2026-03-11,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-11,D04,Silver Spring Station,business,4,delivered,5,0,0
+2026-03-11,D04,Silver Spring Station,residential,4,damaged_refused,1,1,2
+2026-03-11,D04,Silver Spring Station,residential,4,delivered,13,0,0
+2026-03-11,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-11,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-11,D05,Tysons Fairfax Center,business,2,delivered,4,0,0
+2026-03-11,D05,Tysons Fairfax Center,residential,2,delivered,4,0,0
+2026-03-11,D05,Tysons Fairfax Center,residential,2,not_home,2,2,2
+2026-03-11,D05,Tysons Fairfax Center,business,3,delivered,17,0,0
+2026-03-11,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-11,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-11,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-11,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-11,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-11,D05,Tysons Fairfax Center,business,4,not_home,1,1,2
+2026-03-11,D05,Tysons Fairfax Center,residential,4,damaged_refused,1,1,1
+2026-03-11,D05,Tysons Fairfax Center,residential,4,delivered,14,0,0
+2026-03-11,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-11,D06,Hyattsville PG Hub,business,2,delivered,5,0,0
+2026-03-11,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,2
+2026-03-11,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-11,D06,Hyattsville PG Hub,residential,2,not_home,4,4,4
+2026-03-11,D06,Hyattsville PG Hub,business,3,damaged_refused,1,1,1
+2026-03-11,D06,Hyattsville PG Hub,business,3,delivered,6,0,0
+2026-03-11,D06,Hyattsville PG Hub,residential,3,delivered,6,0,0
+2026-03-11,D06,Hyattsville PG Hub,business,4,delivered,8,0,0
+2026-03-11,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-11,D06,Hyattsville PG Hub,residential,4,delivered,7,0,0
+2026-03-11,D06,Hyattsville PG Hub,residential,4,not_home,3,3,3
+2026-03-12,D01,DC Northeast Hub,business,2,address_issue,1,1,2
+2026-03-12,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-12,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-12,D01,DC Northeast Hub,residential,2,not_home,2,2,2
+2026-03-12,D01,DC Northeast Hub,residential,2,weather,1,1,1
+2026-03-12,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-12,D01,DC Northeast Hub,business,3,delivered,11,0,0
+2026-03-12,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-12,D01,DC Northeast Hub,residential,3,delivered,7,0,0
+2026-03-12,D01,DC Northeast Hub,residential,3,weather,1,1,1
+2026-03-12,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-12,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-12,D01,DC Northeast Hub,business,4,weather,1,1,1
+2026-03-12,D01,DC Northeast Hub,residential,4,delivered,13,0,0
+2026-03-12,D02,Arlington Crystal City,business,2,access_code,1,1,1
+2026-03-12,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-12,D02,Arlington Crystal City,residential,2,weather,1,1,1
+2026-03-12,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-12,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-12,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-12,D02,Arlington Crystal City,residential,3,weather,2,2,2
+2026-03-12,D02,Arlington Crystal City,business,4,delivered,11,0,0
+2026-03-12,D02,Arlington Crystal City,business,4,weather,1,1,1
+2026-03-12,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-12,D02,Arlington Crystal City,residential,4,delivered,10,0,0
+2026-03-12,D02,Arlington Crystal City,residential,4,not_home,3,3,4
+2026-03-12,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-12,D03,Alexandria Eisenhower,residential,2,access_code,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-12,D03,Alexandria Eisenhower,residential,2,not_home,2,2,3
+2026-03-12,D03,Alexandria Eisenhower,residential,2,weather,2,2,2
+2026-03-12,D03,Alexandria Eisenhower,business,3,access_code,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-12,D03,Alexandria Eisenhower,business,3,weather,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,residential,3,access_code,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-12,D03,Alexandria Eisenhower,residential,3,not_home,1,1,2
+2026-03-12,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,business,4,delivered,10,0,0
+2026-03-12,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,residential,4,delivered,11,0,0
+2026-03-12,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-12,D03,Alexandria Eisenhower,residential,4,weather,5,5,5
+2026-03-12,D04,Silver Spring Station,business,2,access_code,1,1,1
+2026-03-12,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-12,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-12,D04,Silver Spring Station,residential,2,not_home,1,1,2
+2026-03-12,D04,Silver Spring Station,residential,2,weather,1,1,1
+2026-03-12,D04,Silver Spring Station,business,3,delivered,4,0,0
+2026-03-12,D04,Silver Spring Station,residential,3,address_issue,1,1,1
+2026-03-12,D04,Silver Spring Station,residential,3,damaged_refused,1,1,1
+2026-03-12,D04,Silver Spring Station,residential,3,delivered,10,0,0
+2026-03-12,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-12,D04,Silver Spring Station,business,4,address_issue,1,1,2
+2026-03-12,D04,Silver Spring Station,business,4,delivered,10,0,0
+2026-03-12,D04,Silver Spring Station,business,4,weather,1,1,1
+2026-03-12,D04,Silver Spring Station,residential,4,delivered,7,0,0
+2026-03-12,D04,Silver Spring Station,residential,4,not_home,4,4,6
+2026-03-12,D04,Silver Spring Station,residential,4,weather,2,2,2
+2026-03-12,D05,Tysons Fairfax Center,business,2,delivered,1,0,0
+2026-03-12,D05,Tysons Fairfax Center,business,2,weather,1,1,1
+2026-03-12,D05,Tysons Fairfax Center,residential,2,damaged_refused,1,1,1
+2026-03-12,D05,Tysons Fairfax Center,residential,2,not_home,1,1,2
+2026-03-12,D05,Tysons Fairfax Center,business,3,access_code,2,2,3
+2026-03-12,D05,Tysons Fairfax Center,business,3,address_issue,1,1,2
+2026-03-12,D05,Tysons Fairfax Center,business,3,damaged_refused,2,2,3
+2026-03-12,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-12,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,2
+2026-03-12,D05,Tysons Fairfax Center,residential,3,damaged_refused,1,1,2
+2026-03-12,D05,Tysons Fairfax Center,residential,3,delivered,9,0,0
+2026-03-12,D05,Tysons Fairfax Center,business,4,address_issue,2,2,2
+2026-03-12,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,1
+2026-03-12,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-12,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-12,D05,Tysons Fairfax Center,business,4,weather,1,1,1
+2026-03-12,D05,Tysons Fairfax Center,residential,4,delivered,5,0,0
+2026-03-12,D05,Tysons Fairfax Center,residential,4,weather,3,3,3
+2026-03-12,D06,Hyattsville PG Hub,business,2,delivered,2,0,0
+2026-03-12,D06,Hyattsville PG Hub,business,2,not_home,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-12,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-12,D06,Hyattsville PG Hub,residential,2,weather,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,business,3,delivered,3,0,0
+2026-03-12,D06,Hyattsville PG Hub,business,3,weather,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,residential,3,access_code,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,residential,3,damaged_refused,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,residential,3,delivered,3,0,0
+2026-03-12,D06,Hyattsville PG Hub,residential,3,not_home,2,2,3
+2026-03-12,D06,Hyattsville PG Hub,residential,3,weather,2,2,2
+2026-03-12,D06,Hyattsville PG Hub,business,4,delivered,5,0,0
+2026-03-12,D06,Hyattsville PG Hub,business,4,weather,1,1,1
+2026-03-12,D06,Hyattsville PG Hub,residential,4,delivered,11,0,0
+2026-03-12,D06,Hyattsville PG Hub,residential,4,not_home,4,4,4
+2026-03-12,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-13,D01,DC Northeast Hub,business,2,access_code,1,1,2
+2026-03-13,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-13,D01,DC Northeast Hub,residential,2,address_issue,1,1,1
+2026-03-13,D01,DC Northeast Hub,residential,2,damaged_refused,1,1,1
+2026-03-13,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-13,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-13,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-13,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-13,D01,DC Northeast Hub,residential,3,address_issue,1,1,2
+2026-03-13,D01,DC Northeast Hub,residential,3,delivered,12,0,0
+2026-03-13,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-13,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-13,D01,DC Northeast Hub,business,4,delivered,6,0,0
+2026-03-13,D01,DC Northeast Hub,residential,4,address_issue,1,1,2
+2026-03-13,D01,DC Northeast Hub,residential,4,delivered,14,0,0
+2026-03-13,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-13,D02,Arlington Crystal City,residential,2,delivered,6,0,0
+2026-03-13,D02,Arlington Crystal City,residential,2,not_home,3,3,4
+2026-03-13,D02,Arlington Crystal City,business,3,address_issue,1,1,1
+2026-03-13,D02,Arlington Crystal City,business,3,damaged_refused,1,1,2
+2026-03-13,D02,Arlington Crystal City,business,3,delivered,7,0,0
+2026-03-13,D02,Arlington Crystal City,residential,3,access_code,1,1,1
+2026-03-13,D02,Arlington Crystal City,residential,3,delivered,9,0,0
+2026-03-13,D02,Arlington Crystal City,residential,3,not_home,3,3,3
+2026-03-13,D02,Arlington Crystal City,business,4,address_issue,1,1,1
+2026-03-13,D02,Arlington Crystal City,business,4,delivered,8,0,0
+2026-03-13,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-13,D02,Arlington Crystal City,residential,4,delivered,7,0,0
+2026-03-13,D03,Alexandria Eisenhower,business,2,access_code,2,2,3
+2026-03-13,D03,Alexandria Eisenhower,business,2,delivered,3,0,0
+2026-03-13,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,2
+2026-03-13,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-13,D03,Alexandria Eisenhower,business,3,access_code,1,1,1
+2026-03-13,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-13,D03,Alexandria Eisenhower,residential,3,delivered,8,0,0
+2026-03-13,D03,Alexandria Eisenhower,business,4,delivered,9,0,0
+2026-03-13,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-13,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,2
+2026-03-13,D03,Alexandria Eisenhower,residential,4,delivered,13,0,0
+2026-03-13,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-13,D04,Silver Spring Station,business,2,damaged_refused,1,1,2
+2026-03-13,D04,Silver Spring Station,residential,2,damaged_refused,1,1,2
+2026-03-13,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-13,D04,Silver Spring Station,residential,2,not_home,2,2,3
+2026-03-13,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-13,D04,Silver Spring Station,residential,3,access_code,1,1,1
+2026-03-13,D04,Silver Spring Station,residential,3,delivered,11,0,0
+2026-03-13,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-13,D04,Silver Spring Station,residential,3,weather,1,1,1
+2026-03-13,D04,Silver Spring Station,business,4,damaged_refused,1,1,1
+2026-03-13,D04,Silver Spring Station,business,4,delivered,10,0,0
+2026-03-13,D04,Silver Spring Station,business,4,not_home,1,1,1
+2026-03-13,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-13,D04,Silver Spring Station,residential,4,damaged_refused,1,1,2
+2026-03-13,D04,Silver Spring Station,residential,4,delivered,12,0,0
+2026-03-13,D04,Silver Spring Station,residential,4,not_home,4,4,5
+2026-03-13,D05,Tysons Fairfax Center,business,2,not_home,1,1,1
+2026-03-13,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-13,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-13,D05,Tysons Fairfax Center,business,3,access_code,2,2,2
+2026-03-13,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-13,D05,Tysons Fairfax Center,residential,3,delivered,9,0,0
+2026-03-13,D05,Tysons Fairfax Center,residential,3,not_home,1,1,2
+2026-03-13,D05,Tysons Fairfax Center,business,4,delivered,13,0,0
+2026-03-13,D05,Tysons Fairfax Center,residential,4,delivered,10,0,0
+2026-03-13,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-13,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,2,damaged_refused,1,1,2
+2026-03-13,D06,Hyattsville PG Hub,residential,2,delivered,5,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-13,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,3,access_code,1,1,2
+2026-03-13,D06,Hyattsville PG Hub,residential,3,delivered,11,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-13,D06,Hyattsville PG Hub,business,4,address_issue,1,1,1
+2026-03-13,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,4,delivered,13,0,0
+2026-03-13,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-14,D01,DC Northeast Hub,business,2,delivered,5,0,0
+2026-03-14,D01,DC Northeast Hub,residential,2,delivered,6,0,0
+2026-03-14,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-14,D01,DC Northeast Hub,business,3,delivered,7,0,0
+2026-03-14,D01,DC Northeast Hub,residential,3,delivered,5,0,0
+2026-03-14,D01,DC Northeast Hub,residential,3,not_home,2,2,2
+2026-03-14,D01,DC Northeast Hub,business,4,delivered,7,0,0
+2026-03-14,D01,DC Northeast Hub,residential,4,delivered,13,0,0
+2026-03-14,D01,DC Northeast Hub,residential,4,not_home,3,3,3
+2026-03-14,D02,Arlington Crystal City,business,2,address_issue,1,1,1
+2026-03-14,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-14,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-14,D02,Arlington Crystal City,business,3,delivered,8,0,0
+2026-03-14,D02,Arlington Crystal City,residential,3,delivered,4,0,0
+2026-03-14,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-14,D02,Arlington Crystal City,business,4,delivered,8,0,0
+2026-03-14,D02,Arlington Crystal City,business,4,not_home,2,2,2
+2026-03-14,D02,Arlington Crystal City,residential,4,delivered,13,0,0
+2026-03-14,D02,Arlington Crystal City,residential,4,not_home,1,1,2
+2026-03-14,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,2,damaged_refused,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,business,3,access_code,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,business,3,delivered,9,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,3,delivered,7,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,business,4,delivered,5,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-14,D03,Alexandria Eisenhower,residential,4,delivered,21,0,0
+2026-03-14,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-14,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-14,D04,Silver Spring Station,residential,2,address_issue,1,1,1
+2026-03-14,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-14,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-14,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-14,D04,Silver Spring Station,residential,3,address_issue,1,1,2
+2026-03-14,D04,Silver Spring Station,residential,3,delivered,11,0,0
+2026-03-14,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-14,D04,Silver Spring Station,business,4,access_code,1,1,2
+2026-03-14,D04,Silver Spring Station,business,4,delivered,9,0,0
+2026-03-14,D04,Silver Spring Station,residential,4,address_issue,2,2,2
+2026-03-14,D04,Silver Spring Station,residential,4,damaged_refused,1,1,1
+2026-03-14,D04,Silver Spring Station,residential,4,delivered,10,0,0
+2026-03-14,D04,Silver Spring Station,residential,4,not_home,4,4,6
+2026-03-14,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-14,D05,Tysons Fairfax Center,business,2,delivered,1,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,2,not_home,3,3,3
+2026-03-14,D05,Tysons Fairfax Center,business,3,delivered,13,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,3,delivered,5,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,3,not_home,1,1,2
+2026-03-14,D05,Tysons Fairfax Center,business,4,address_issue,1,1,1
+2026-03-14,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,1
+2026-03-14,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-14,D05,Tysons Fairfax Center,residential,4,damaged_refused,1,1,1
+2026-03-14,D05,Tysons Fairfax Center,residential,4,delivered,6,0,0
+2026-03-14,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-14,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-14,D06,Hyattsville PG Hub,business,2,address_issue,2,2,3
+2026-03-14,D06,Hyattsville PG Hub,business,2,delivered,4,0,0
+2026-03-14,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,2
+2026-03-14,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-14,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-14,D06,Hyattsville PG Hub,business,3,access_code,1,1,2
+2026-03-14,D06,Hyattsville PG Hub,business,3,delivered,4,0,0
+2026-03-14,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-14,D06,Hyattsville PG Hub,residential,3,delivered,7,0,0
+2026-03-14,D06,Hyattsville PG Hub,business,4,access_code,1,1,1
+2026-03-14,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-14,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,2
+2026-03-14,D06,Hyattsville PG Hub,residential,4,delivered,16,0,0
+2026-03-15,D01,DC Northeast Hub,business,2,access_code,2,2,3
+2026-03-15,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-15,D01,DC Northeast Hub,residential,2,delivered,4,0,0
+2026-03-15,D01,DC Northeast Hub,business,3,delivered,5,0,0
+2026-03-15,D01,DC Northeast Hub,residential,3,delivered,15,0,0
+2026-03-15,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-15,D01,DC Northeast Hub,business,4,delivered,9,0,0
+2026-03-15,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-15,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-15,D01,DC Northeast Hub,residential,4,damaged_refused,1,1,2
+2026-03-15,D01,DC Northeast Hub,residential,4,delivered,15,0,0
+2026-03-15,D02,Arlington Crystal City,business,2,address_issue,1,1,1
+2026-03-15,D02,Arlington Crystal City,business,2,delivered,4,0,0
+2026-03-15,D02,Arlington Crystal City,residential,2,address_issue,1,1,2
+2026-03-15,D02,Arlington Crystal City,residential,2,delivered,6,0,0
+2026-03-15,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-15,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-15,D02,Arlington Crystal City,residential,3,delivered,12,0,0
+2026-03-15,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-15,D02,Arlington Crystal City,business,4,access_code,1,1,2
+2026-03-15,D02,Arlington Crystal City,business,4,delivered,9,0,0
+2026-03-15,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-15,D02,Arlington Crystal City,residential,4,delivered,12,0,0
+2026-03-15,D02,Arlington Crystal City,residential,4,not_home,1,1,1
+2026-03-15,D03,Alexandria Eisenhower,business,2,address_issue,2,2,3
+2026-03-15,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-15,D03,Alexandria Eisenhower,residential,2,damaged_refused,1,1,1
+2026-03-15,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-15,D03,Alexandria Eisenhower,residential,2,not_home,3,3,3
+2026-03-15,D03,Alexandria Eisenhower,business,3,access_code,1,1,1
+2026-03-15,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-15,D03,Alexandria Eisenhower,business,3,not_home,1,1,2
+2026-03-15,D03,Alexandria Eisenhower,residential,3,delivered,7,0,0
+2026-03-15,D03,Alexandria Eisenhower,business,4,delivered,11,0,0
+2026-03-15,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-15,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-15,D03,Alexandria Eisenhower,residential,4,delivered,8,0,0
+2026-03-15,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-15,D04,Silver Spring Station,residential,2,address_issue,1,1,2
+2026-03-15,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-15,D04,Silver Spring Station,residential,2,not_home,3,3,3
+2026-03-15,D04,Silver Spring Station,business,3,delivered,6,0,0
+2026-03-15,D04,Silver Spring Station,residential,3,delivered,8,0,0
+2026-03-15,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-15,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-15,D04,Silver Spring Station,business,4,not_home,1,1,1
+2026-03-15,D04,Silver Spring Station,residential,4,delivered,13,0,0
+2026-03-15,D04,Silver Spring Station,residential,4,not_home,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,2,address_issue,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,2,damaged_refused,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,2,not_home,2,2,2
+2026-03-15,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,3,damaged_refused,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,3,delivered,14,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,business,4,delivered,8,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-15,D05,Tysons Fairfax Center,residential,4,delivered,16,0,0
+2026-03-15,D05,Tysons Fairfax Center,residential,4,not_home,1,1,2
+2026-03-15,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-15,D06,Hyattsville PG Hub,business,2,access_code,1,1,1
+2026-03-15,D06,Hyattsville PG Hub,residential,2,delivered,2,0,0
+2026-03-15,D06,Hyattsville PG Hub,residential,2,not_home,2,2,4
+2026-03-15,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-15,D06,Hyattsville PG Hub,residential,3,damaged_refused,1,1,1
+2026-03-15,D06,Hyattsville PG Hub,residential,3,delivered,6,0,0
+2026-03-15,D06,Hyattsville PG Hub,residential,3,not_home,1,1,2
+2026-03-15,D06,Hyattsville PG Hub,business,4,delivered,13,0,0
+2026-03-15,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-15,D06,Hyattsville PG Hub,residential,4,delivered,10,0,0
+2026-03-15,D06,Hyattsville PG Hub,residential,4,not_home,1,1,2
+2026-03-16,D01,DC Northeast Hub,business,2,access_code,1,1,1
+2026-03-16,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-16,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-16,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-16,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-16,D01,DC Northeast Hub,business,3,delivered,8,0,0
+2026-03-16,D01,DC Northeast Hub,residential,3,address_issue,2,2,2
+2026-03-16,D01,DC Northeast Hub,residential,3,delivered,4,0,0
+2026-03-16,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-16,D01,DC Northeast Hub,residential,4,delivered,12,0,0
+2026-03-16,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-16,D02,Arlington Crystal City,business,2,delivered,2,0,0
+2026-03-16,D02,Arlington Crystal City,residential,2,delivered,6,0,0
+2026-03-16,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-16,D02,Arlington Crystal City,business,3,delivered,8,0,0
+2026-03-16,D02,Arlington Crystal City,residential,3,access_code,1,1,1
+2026-03-16,D02,Arlington Crystal City,residential,3,damaged_refused,1,1,1
+2026-03-16,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-16,D02,Arlington Crystal City,business,4,delivered,5,0,0
+2026-03-16,D02,Arlington Crystal City,residential,4,delivered,18,0,0
+2026-03-16,D02,Arlington Crystal City,residential,4,not_home,1,1,1
+2026-03-16,D02,Arlington Crystal City,residential,4,weather,1,1,1
+2026-03-16,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-16,D03,Alexandria Eisenhower,business,2,not_home,1,1,1
+2026-03-16,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-16,D03,Alexandria Eisenhower,residential,2,not_home,2,2,2
+2026-03-16,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-16,D03,Alexandria Eisenhower,residential,3,delivered,9,0,0
+2026-03-16,D03,Alexandria Eisenhower,residential,3,not_home,3,3,3
+2026-03-16,D03,Alexandria Eisenhower,business,4,delivered,13,0,0
+2026-03-16,D03,Alexandria Eisenhower,residential,4,access_code,1,1,2
+2026-03-16,D03,Alexandria Eisenhower,residential,4,delivered,11,0,0
+2026-03-16,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-16,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-16,D04,Silver Spring Station,residential,2,address_issue,1,1,1
+2026-03-16,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-16,D04,Silver Spring Station,residential,2,not_home,1,1,2
+2026-03-16,D04,Silver Spring Station,business,3,delivered,6,0,0
+2026-03-16,D04,Silver Spring Station,business,3,not_home,1,1,1
+2026-03-16,D04,Silver Spring Station,residential,3,address_issue,1,1,1
+2026-03-16,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-16,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-16,D04,Silver Spring Station,residential,4,delivered,10,0,0
+2026-03-16,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,2,damaged_refused,1,1,1
+2026-03-16,D05,Tysons Fairfax Center,residential,2,delivered,6,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-16,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-16,D05,Tysons Fairfax Center,residential,3,delivered,10,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-16,D05,Tysons Fairfax Center,business,4,address_issue,2,2,2
+2026-03-16,D05,Tysons Fairfax Center,business,4,delivered,17,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,4,delivered,7,0,0
+2026-03-16,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-16,D06,Hyattsville PG Hub,business,2,access_code,1,1,2
+2026-03-16,D06,Hyattsville PG Hub,business,2,delivered,3,0,0
+2026-03-16,D06,Hyattsville PG Hub,residential,2,delivered,4,0,0
+2026-03-16,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-16,D06,Hyattsville PG Hub,business,3,delivered,6,0,0
+2026-03-16,D06,Hyattsville PG Hub,business,3,not_home,1,1,1
+2026-03-16,D06,Hyattsville PG Hub,residential,3,delivered,10,0,0
+2026-03-16,D06,Hyattsville PG Hub,residential,3,not_home,2,2,3
+2026-03-16,D06,Hyattsville PG Hub,business,4,delivered,6,0,0
+2026-03-16,D06,Hyattsville PG Hub,business,4,not_home,2,2,2
+2026-03-16,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-16,D06,Hyattsville PG Hub,residential,4,delivered,12,0,0
+2026-03-16,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-17,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-17,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-17,D01,DC Northeast Hub,business,3,delivered,5,0,0
+2026-03-17,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-17,D01,DC Northeast Hub,residential,3,delivered,4,0,0
+2026-03-17,D01,DC Northeast Hub,residential,3,not_home,2,2,2
+2026-03-17,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-17,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-17,D01,DC Northeast Hub,business,4,delivered,10,0,0
+2026-03-17,D01,DC Northeast Hub,residential,4,delivered,8,0,0
+2026-03-17,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-17,D02,Arlington Crystal City,residential,2,access_code,1,1,1
+2026-03-17,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-17,D02,Arlington Crystal City,business,3,delivered,3,0,0
+2026-03-17,D02,Arlington Crystal City,residential,3,access_code,1,1,1
+2026-03-17,D02,Arlington Crystal City,residential,3,damaged_refused,1,1,1
+2026-03-17,D02,Arlington Crystal City,residential,3,delivered,10,0,0
+2026-03-17,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-17,D02,Arlington Crystal City,business,4,delivered,15,0,0
+2026-03-17,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-17,D02,Arlington Crystal City,residential,4,delivered,11,0,0
+2026-03-17,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-17,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-17,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-17,D03,Alexandria Eisenhower,residential,2,not_home,2,2,2
+2026-03-17,D03,Alexandria Eisenhower,business,3,delivered,6,0,0
+2026-03-17,D03,Alexandria Eisenhower,residential,3,damaged_refused,1,1,2
+2026-03-17,D03,Alexandria Eisenhower,residential,3,delivered,9,0,0
+2026-03-17,D03,Alexandria Eisenhower,business,4,address_issue,2,2,3
+2026-03-17,D03,Alexandria Eisenhower,business,4,damaged_refused,1,1,1
+2026-03-17,D03,Alexandria Eisenhower,business,4,delivered,11,0,0
+2026-03-17,D03,Alexandria Eisenhower,business,4,weather,1,1,1
+2026-03-17,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-17,D03,Alexandria Eisenhower,residential,4,delivered,7,0,0
+2026-03-17,D03,Alexandria Eisenhower,residential,4,not_home,4,4,5
+2026-03-17,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-17,D04,Silver Spring Station,business,3,access_code,1,1,1
+2026-03-17,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-17,D04,Silver Spring Station,residential,3,damaged_refused,1,1,1
+2026-03-17,D04,Silver Spring Station,residential,3,delivered,13,0,0
+2026-03-17,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-17,D04,Silver Spring Station,business,4,delivered,9,0,0
+2026-03-17,D04,Silver Spring Station,residential,4,delivered,16,0,0
+2026-03-17,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-17,D05,Tysons Fairfax Center,business,2,delivered,1,0,0
+2026-03-17,D05,Tysons Fairfax Center,residential,2,access_code,1,1,2
+2026-03-17,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-17,D05,Tysons Fairfax Center,residential,2,delivered,1,0,0
+2026-03-17,D05,Tysons Fairfax Center,business,3,delivered,11,0,0
+2026-03-17,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-17,D05,Tysons Fairfax Center,residential,3,delivered,3,0,0
+2026-03-17,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-17,D05,Tysons Fairfax Center,business,4,delivered,8,0,0
+2026-03-17,D05,Tysons Fairfax Center,residential,4,access_code,1,1,1
+2026-03-17,D05,Tysons Fairfax Center,residential,4,delivered,13,0,0
+2026-03-17,D05,Tysons Fairfax Center,residential,4,not_home,3,3,4
+2026-03-17,D05,Tysons Fairfax Center,residential,4,weather,1,1,1
+2026-03-17,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,1
+2026-03-17,D06,Hyattsville PG Hub,residential,2,delivered,4,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,2,weather,1,1,1
+2026-03-17,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-17,D06,Hyattsville PG Hub,residential,3,delivered,10,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,3,not_home,2,2,2
+2026-03-17,D06,Hyattsville PG Hub,business,4,access_code,1,1,2
+2026-03-17,D06,Hyattsville PG Hub,business,4,damaged_refused,1,1,1
+2026-03-17,D06,Hyattsville PG Hub,business,4,delivered,10,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,4,address_issue,2,2,2
+2026-03-17,D06,Hyattsville PG Hub,residential,4,delivered,13,0,0
+2026-03-17,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-18,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-18,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-18,D01,DC Northeast Hub,business,3,delivered,13,0,0
+2026-03-18,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-18,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-18,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-18,D01,DC Northeast Hub,business,4,delivered,4,0,0
+2026-03-18,D01,DC Northeast Hub,residential,4,delivered,7,0,0
+2026-03-18,D01,DC Northeast Hub,residential,4,not_home,3,3,3
+2026-03-18,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-18,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-18,D02,Arlington Crystal City,residential,2,weather,1,1,1
+2026-03-18,D02,Arlington Crystal City,business,3,delivered,11,0,0
+2026-03-18,D02,Arlington Crystal City,residential,3,delivered,4,0,0
+2026-03-18,D02,Arlington Crystal City,business,4,delivered,7,0,0
+2026-03-18,D02,Arlington Crystal City,residential,4,delivered,17,0,0
+2026-03-18,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-18,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-18,D03,Alexandria Eisenhower,residential,2,not_home,2,2,3
+2026-03-18,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-18,D03,Alexandria Eisenhower,residential,3,delivered,6,0,0
+2026-03-18,D03,Alexandria Eisenhower,business,4,address_issue,1,1,2
+2026-03-18,D03,Alexandria Eisenhower,business,4,delivered,8,0,0
+2026-03-18,D03,Alexandria Eisenhower,residential,4,delivered,15,0,0
+2026-03-18,D03,Alexandria Eisenhower,residential,4,not_home,1,1,2
+2026-03-18,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-18,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-18,D04,Silver Spring Station,business,3,address_issue,1,1,1
+2026-03-18,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-18,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-18,D04,Silver Spring Station,residential,3,not_home,2,2,3
+2026-03-18,D04,Silver Spring Station,business,4,delivered,1,0,0
+2026-03-18,D04,Silver Spring Station,residential,4,access_code,1,1,1
+2026-03-18,D04,Silver Spring Station,residential,4,delivered,18,0,0
+2026-03-18,D04,Silver Spring Station,residential,4,not_home,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,2,address_issue,2,2,2
+2026-03-18,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-18,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-18,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,3,address_issue,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,3,delivered,9,0,0
+2026-03-18,D05,Tysons Fairfax Center,business,3,not_home,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-18,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,4,address_issue,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,business,4,delivered,8,0,0
+2026-03-18,D05,Tysons Fairfax Center,business,4,not_home,2,2,2
+2026-03-18,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-18,D05,Tysons Fairfax Center,residential,4,delivered,6,0,0
+2026-03-18,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-18,D06,Hyattsville PG Hub,business,2,delivered,3,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,2,damaged_refused,1,1,1
+2026-03-18,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-18,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,3,delivered,6,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,3,not_home,3,3,3
+2026-03-18,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,4,delivered,9,0,0
+2026-03-18,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-19,D01,DC Northeast Hub,business,2,delivered,5,0,0
+2026-03-19,D01,DC Northeast Hub,residential,2,delivered,5,0,0
+2026-03-19,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-19,D01,DC Northeast Hub,residential,3,delivered,7,0,0
+2026-03-19,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-19,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-19,D01,DC Northeast Hub,residential,4,delivered,13,0,0
+2026-03-19,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-19,D02,Arlington Crystal City,business,2,delivered,3,0,0
+2026-03-19,D02,Arlington Crystal City,residential,2,delivered,5,0,0
+2026-03-19,D02,Arlington Crystal City,business,3,address_issue,1,1,1
+2026-03-19,D02,Arlington Crystal City,business,3,delivered,7,0,0
+2026-03-19,D02,Arlington Crystal City,residential,3,delivered,10,0,0
+2026-03-19,D02,Arlington Crystal City,residential,3,not_home,2,2,2
+2026-03-19,D02,Arlington Crystal City,business,4,access_code,1,1,1
+2026-03-19,D02,Arlington Crystal City,business,4,delivered,9,0,0
+2026-03-19,D02,Arlington Crystal City,residential,4,delivered,8,0,0
+2026-03-19,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-19,D03,Alexandria Eisenhower,business,2,delivered,3,0,0
+2026-03-19,D03,Alexandria Eisenhower,residential,2,delivered,4,0,0
+2026-03-19,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-19,D03,Alexandria Eisenhower,residential,3,delivered,7,0,0
+2026-03-19,D03,Alexandria Eisenhower,residential,3,not_home,2,2,2
+2026-03-19,D03,Alexandria Eisenhower,business,4,access_code,1,1,2
+2026-03-19,D03,Alexandria Eisenhower,business,4,damaged_refused,1,1,1
+2026-03-19,D03,Alexandria Eisenhower,business,4,delivered,10,0,0
+2026-03-19,D03,Alexandria Eisenhower,residential,4,delivered,15,0,0
+2026-03-19,D03,Alexandria Eisenhower,residential,4,not_home,3,3,5
+2026-03-19,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-19,D04,Silver Spring Station,residential,2,access_code,1,1,1
+2026-03-19,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-19,D04,Silver Spring Station,residential,2,not_home,2,2,2
+2026-03-19,D04,Silver Spring Station,residential,2,weather,1,1,2
+2026-03-19,D04,Silver Spring Station,business,3,delivered,8,0,0
+2026-03-19,D04,Silver Spring Station,business,3,not_home,1,1,1
+2026-03-19,D04,Silver Spring Station,residential,3,address_issue,2,2,2
+2026-03-19,D04,Silver Spring Station,residential,3,delivered,9,0,0
+2026-03-19,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-19,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-19,D04,Silver Spring Station,business,4,delivered,10,0,0
+2026-03-19,D04,Silver Spring Station,business,4,weather,1,1,1
+2026-03-19,D04,Silver Spring Station,residential,4,damaged_refused,1,1,2
+2026-03-19,D04,Silver Spring Station,residential,4,delivered,19,0,0
+2026-03-19,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-19,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-19,D05,Tysons Fairfax Center,residential,2,address_issue,2,2,3
+2026-03-19,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-19,D05,Tysons Fairfax Center,residential,2,not_home,1,1,2
+2026-03-19,D05,Tysons Fairfax Center,business,3,access_code,1,1,2
+2026-03-19,D05,Tysons Fairfax Center,business,3,delivered,4,0,0
+2026-03-19,D05,Tysons Fairfax Center,business,3,not_home,1,1,1
+2026-03-19,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-19,D05,Tysons Fairfax Center,residential,3,delivered,6,0,0
+2026-03-19,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-19,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-19,D05,Tysons Fairfax Center,business,4,delivered,16,0,0
+2026-03-19,D05,Tysons Fairfax Center,residential,4,address_issue,3,3,4
+2026-03-19,D05,Tysons Fairfax Center,residential,4,delivered,13,0,0
+2026-03-19,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-19,D06,Hyattsville PG Hub,business,2,delivered,3,0,0
+2026-03-19,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-19,D06,Hyattsville PG Hub,business,3,address_issue,1,1,1
+2026-03-19,D06,Hyattsville PG Hub,business,3,delivered,2,0,0
+2026-03-19,D06,Hyattsville PG Hub,business,3,not_home,2,2,2
+2026-03-19,D06,Hyattsville PG Hub,residential,3,delivered,5,0,0
+2026-03-19,D06,Hyattsville PG Hub,residential,3,not_home,2,2,2
+2026-03-19,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-19,D06,Hyattsville PG Hub,business,4,not_home,1,1,1
+2026-03-19,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-19,D06,Hyattsville PG Hub,residential,4,delivered,16,0,0
+2026-03-19,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-20,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-20,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-20,D01,DC Northeast Hub,business,3,address_issue,1,1,1
+2026-03-20,D01,DC Northeast Hub,business,3,delivered,5,0,0
+2026-03-20,D01,DC Northeast Hub,business,3,weather,1,1,1
+2026-03-20,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-20,D01,DC Northeast Hub,residential,3,not_home,2,2,3
+2026-03-20,D01,DC Northeast Hub,residential,3,weather,2,2,2
+2026-03-20,D01,DC Northeast Hub,business,4,address_issue,2,2,2
+2026-03-20,D01,DC Northeast Hub,business,4,delivered,13,0,0
+2026-03-20,D01,DC Northeast Hub,business,4,weather,1,1,1
+2026-03-20,D01,DC Northeast Hub,residential,4,delivered,8,0,0
+2026-03-20,D01,DC Northeast Hub,residential,4,not_home,2,2,2
+2026-03-20,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-20,D02,Arlington Crystal City,business,2,weather,1,1,1
+2026-03-20,D02,Arlington Crystal City,residential,2,not_home,2,2,3
+2026-03-20,D02,Arlington Crystal City,residential,2,weather,1,1,1
+2026-03-20,D02,Arlington Crystal City,business,3,access_code,2,2,2
+2026-03-20,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-20,D02,Arlington Crystal City,business,3,weather,1,1,1
+2026-03-20,D02,Arlington Crystal City,residential,3,delivered,6,0,0
+2026-03-20,D02,Arlington Crystal City,residential,3,not_home,3,3,3
+2026-03-20,D02,Arlington Crystal City,business,4,access_code,1,1,1
+2026-03-20,D02,Arlington Crystal City,business,4,delivered,6,0,0
+2026-03-20,D02,Arlington Crystal City,business,4,weather,1,1,1
+2026-03-20,D02,Arlington Crystal City,residential,4,damaged_refused,1,1,1
+2026-03-20,D02,Arlington Crystal City,residential,4,delivered,14,0,0
+2026-03-20,D02,Arlington Crystal City,residential,4,not_home,1,1,2
+2026-03-20,D02,Arlington Crystal City,residential,4,weather,1,1,1
+2026-03-20,D03,Alexandria Eisenhower,business,2,address_issue,1,1,2
+2026-03-20,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-20,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,1
+2026-03-20,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-20,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-20,D03,Alexandria Eisenhower,business,3,weather,1,1,2
+2026-03-20,D03,Alexandria Eisenhower,residential,3,delivered,4,0,0
+2026-03-20,D03,Alexandria Eisenhower,residential,3,not_home,2,2,2
+2026-03-20,D03,Alexandria Eisenhower,residential,3,weather,1,1,1
+2026-03-20,D03,Alexandria Eisenhower,business,4,delivered,12,0,0
+2026-03-20,D03,Alexandria Eisenhower,business,4,weather,1,1,1
+2026-03-20,D03,Alexandria Eisenhower,residential,4,delivered,9,0,0
+2026-03-20,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-20,D03,Alexandria Eisenhower,residential,4,weather,2,2,2
+2026-03-20,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-20,D04,Silver Spring Station,residential,2,delivered,1,0,0
+2026-03-20,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-20,D04,Silver Spring Station,residential,2,weather,1,1,1
+2026-03-20,D04,Silver Spring Station,business,3,address_issue,1,1,1
+2026-03-20,D04,Silver Spring Station,business,3,delivered,3,0,0
+2026-03-20,D04,Silver Spring Station,business,3,weather,1,1,1
+2026-03-20,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-20,D04,Silver Spring Station,residential,3,weather,1,1,1
+2026-03-20,D04,Silver Spring Station,business,4,delivered,6,0,0
+2026-03-20,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-20,D04,Silver Spring Station,residential,4,delivered,11,0,0
+2026-03-20,D04,Silver Spring Station,residential,4,not_home,2,2,3
+2026-03-20,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-20,D05,Tysons Fairfax Center,business,2,not_home,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,residential,2,weather,2,2,2
+2026-03-20,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,business,3,damaged_refused,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,business,3,delivered,8,0,0
+2026-03-20,D05,Tysons Fairfax Center,business,3,not_home,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,business,3,weather,2,2,2
+2026-03-20,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,2
+2026-03-20,D05,Tysons Fairfax Center,residential,3,delivered,2,0,0
+2026-03-20,D05,Tysons Fairfax Center,residential,3,not_home,2,2,3
+2026-03-20,D05,Tysons Fairfax Center,residential,3,weather,2,2,2
+2026-03-20,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,business,4,delivered,11,0,0
+2026-03-20,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,business,4,weather,3,3,3
+2026-03-20,D05,Tysons Fairfax Center,residential,4,access_code,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-20,D05,Tysons Fairfax Center,residential,4,delivered,13,0,0
+2026-03-20,D05,Tysons Fairfax Center,residential,4,weather,2,2,2
+2026-03-20,D06,Hyattsville PG Hub,business,2,access_code,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,business,2,damaged_refused,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,business,2,delivered,5,0,0
+2026-03-20,D06,Hyattsville PG Hub,business,2,weather,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-20,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,business,3,delivered,4,0,0
+2026-03-20,D06,Hyattsville PG Hub,business,3,weather,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,residential,3,access_code,2,2,2
+2026-03-20,D06,Hyattsville PG Hub,residential,3,address_issue,2,2,3
+2026-03-20,D06,Hyattsville PG Hub,residential,3,delivered,15,0,0
+2026-03-20,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,residential,3,weather,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-20,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-20,D06,Hyattsville PG Hub,residential,4,delivered,6,0,0
+2026-03-20,D06,Hyattsville PG Hub,residential,4,not_home,3,3,4
+2026-03-20,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-21,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-21,D01,DC Northeast Hub,residential,2,address_issue,1,1,1
+2026-03-21,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-21,D01,DC Northeast Hub,residential,2,weather,4,4,4
+2026-03-21,D01,DC Northeast Hub,business,3,delivered,3,0,0
+2026-03-21,D01,DC Northeast Hub,business,3,weather,1,1,1
+2026-03-21,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-21,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-21,D01,DC Northeast Hub,business,4,access_code,1,1,2
+2026-03-21,D01,DC Northeast Hub,business,4,delivered,10,0,0
+2026-03-21,D01,DC Northeast Hub,residential,4,address_issue,1,1,2
+2026-03-21,D01,DC Northeast Hub,residential,4,delivered,10,0,0
+2026-03-21,D01,DC Northeast Hub,residential,4,weather,2,2,2
+2026-03-21,D02,Arlington Crystal City,business,2,access_code,1,1,1
+2026-03-21,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-21,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-21,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-21,D02,Arlington Crystal City,business,3,weather,1,1,1
+2026-03-21,D02,Arlington Crystal City,residential,3,address_issue,3,3,3
+2026-03-21,D02,Arlington Crystal City,residential,3,delivered,6,0,0
+2026-03-21,D02,Arlington Crystal City,residential,3,not_home,1,1,2
+2026-03-21,D02,Arlington Crystal City,residential,3,weather,1,1,1
+2026-03-21,D02,Arlington Crystal City,business,4,access_code,1,1,1
+2026-03-21,D02,Arlington Crystal City,business,4,address_issue,2,2,2
+2026-03-21,D02,Arlington Crystal City,business,4,delivered,9,0,0
+2026-03-21,D02,Arlington Crystal City,business,4,not_home,1,1,1
+2026-03-21,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-21,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-21,D02,Arlington Crystal City,residential,4,delivered,8,0,0
+2026-03-21,D02,Arlington Crystal City,residential,4,not_home,4,4,4
+2026-03-21,D02,Arlington Crystal City,residential,4,weather,2,2,2
+2026-03-21,D03,Alexandria Eisenhower,business,2,delivered,4,0,0
+2026-03-21,D03,Alexandria Eisenhower,business,2,not_home,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,business,2,weather,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-21,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,2,weather,2,2,2
+2026-03-21,D03,Alexandria Eisenhower,business,3,access_code,2,2,2
+2026-03-21,D03,Alexandria Eisenhower,business,3,delivered,7,0,0
+2026-03-21,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,business,3,weather,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,3,address_issue,1,1,2
+2026-03-21,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-21,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,3,weather,2,2,2
+2026-03-21,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,business,4,address_issue,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,business,4,delivered,12,0,0
+2026-03-21,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,4,delivered,16,0,0
+2026-03-21,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-21,D03,Alexandria Eisenhower,residential,4,weather,2,2,2
+2026-03-21,D04,Silver Spring Station,business,2,weather,1,1,1
+2026-03-21,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-21,D04,Silver Spring Station,business,3,address_issue,1,1,1
+2026-03-21,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-21,D04,Silver Spring Station,residential,3,address_issue,2,2,2
+2026-03-21,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-21,D04,Silver Spring Station,residential,3,not_home,3,3,3
+2026-03-21,D04,Silver Spring Station,residential,3,weather,2,2,2
+2026-03-21,D04,Silver Spring Station,business,4,delivered,12,0,0
+2026-03-21,D04,Silver Spring Station,business,4,weather,2,2,2
+2026-03-21,D04,Silver Spring Station,residential,4,delivered,11,0,0
+2026-03-21,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-21,D04,Silver Spring Station,residential,4,weather,2,2,2
+2026-03-21,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,business,2,delivered,1,0,0
+2026-03-21,D05,Tysons Fairfax Center,residential,2,delivered,1,0,0
+2026-03-21,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,business,3,delivered,14,0,0
+2026-03-21,D05,Tysons Fairfax Center,business,3,not_home,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,residential,3,delivered,6,0,0
+2026-03-21,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-21,D05,Tysons Fairfax Center,residential,3,weather,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,business,4,delivered,11,0,0
+2026-03-21,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,business,4,weather,2,2,2
+2026-03-21,D05,Tysons Fairfax Center,residential,4,access_code,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-21,D05,Tysons Fairfax Center,residential,4,delivered,5,0,0
+2026-03-21,D05,Tysons Fairfax Center,residential,4,not_home,2,2,3
+2026-03-21,D05,Tysons Fairfax Center,residential,4,weather,3,3,3
+2026-03-21,D06,Hyattsville PG Hub,business,2,access_code,1,1,1
+2026-03-21,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-21,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-21,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-21,D06,Hyattsville PG Hub,residential,2,weather,1,1,1
+2026-03-21,D06,Hyattsville PG Hub,business,3,access_code,2,2,2
+2026-03-21,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-21,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-21,D06,Hyattsville PG Hub,residential,3,delivered,5,0,0
+2026-03-21,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-21,D06,Hyattsville PG Hub,business,4,delivered,8,0,0
+2026-03-21,D06,Hyattsville PG Hub,business,4,weather,1,1,1
+2026-03-21,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,2
+2026-03-21,D06,Hyattsville PG Hub,residential,4,delivered,14,0,0
+2026-03-21,D06,Hyattsville PG Hub,residential,4,not_home,6,6,7
+2026-03-22,D01,DC Northeast Hub,business,2,address_issue,1,1,2
+2026-03-22,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-22,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-22,D01,DC Northeast Hub,residential,2,not_home,2,2,2
+2026-03-22,D01,DC Northeast Hub,business,3,access_code,2,2,2
+2026-03-22,D01,DC Northeast Hub,business,3,delivered,10,0,0
+2026-03-22,D01,DC Northeast Hub,residential,3,address_issue,1,1,1
+2026-03-22,D01,DC Northeast Hub,residential,3,delivered,8,0,0
+2026-03-22,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-22,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-22,D01,DC Northeast Hub,residential,4,damaged_refused,1,1,1
+2026-03-22,D01,DC Northeast Hub,residential,4,delivered,13,0,0
+2026-03-22,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-22,D02,Arlington Crystal City,business,2,delivered,2,0,0
+2026-03-22,D02,Arlington Crystal City,residential,2,access_code,1,1,2
+2026-03-22,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-22,D02,Arlington Crystal City,residential,2,not_home,1,1,2
+2026-03-22,D02,Arlington Crystal City,business,3,delivered,6,0,0
+2026-03-22,D02,Arlington Crystal City,residential,3,address_issue,1,1,1
+2026-03-22,D02,Arlington Crystal City,residential,3,delivered,7,0,0
+2026-03-22,D02,Arlington Crystal City,business,4,delivered,5,0,0
+2026-03-22,D02,Arlington Crystal City,residential,4,delivered,14,0,0
+2026-03-22,D02,Arlington Crystal City,residential,4,not_home,1,1,1
+2026-03-22,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-22,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-22,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-22,D03,Alexandria Eisenhower,residential,2,not_home,4,4,5
+2026-03-22,D03,Alexandria Eisenhower,business,3,access_code,1,1,1
+2026-03-22,D03,Alexandria Eisenhower,business,3,damaged_refused,1,1,1
+2026-03-22,D03,Alexandria Eisenhower,business,3,delivered,12,0,0
+2026-03-22,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-22,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-22,D03,Alexandria Eisenhower,business,4,delivered,7,0,0
+2026-03-22,D03,Alexandria Eisenhower,residential,4,delivered,9,0,0
+2026-03-22,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-22,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-22,D04,Silver Spring Station,residential,2,not_home,3,3,3
+2026-03-22,D04,Silver Spring Station,business,3,delivered,8,0,0
+2026-03-22,D04,Silver Spring Station,residential,3,access_code,1,1,1
+2026-03-22,D04,Silver Spring Station,residential,3,damaged_refused,1,1,1
+2026-03-22,D04,Silver Spring Station,residential,3,delivered,14,0,0
+2026-03-22,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-22,D04,Silver Spring Station,business,4,delivered,9,0,0
+2026-03-22,D04,Silver Spring Station,residential,4,damaged_refused,1,1,2
+2026-03-22,D04,Silver Spring Station,residential,4,delivered,14,0,0
+2026-03-22,D04,Silver Spring Station,residential,4,weather,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,2,damaged_refused,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,3,delivered,13,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,4,address_issue,1,1,1
+2026-03-22,D05,Tysons Fairfax Center,business,4,delivered,11,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,4,delivered,7,0,0
+2026-03-22,D05,Tysons Fairfax Center,residential,4,not_home,3,3,4
+2026-03-22,D06,Hyattsville PG Hub,business,2,address_issue,1,1,1
+2026-03-22,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-22,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-22,D06,Hyattsville PG Hub,residential,2,not_home,2,2,3
+2026-03-22,D06,Hyattsville PG Hub,business,3,address_issue,1,1,1
+2026-03-22,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-22,D06,Hyattsville PG Hub,residential,3,damaged_refused,1,1,2
+2026-03-22,D06,Hyattsville PG Hub,residential,3,delivered,4,0,0
+2026-03-22,D06,Hyattsville PG Hub,business,4,access_code,1,1,1
+2026-03-22,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-22,D06,Hyattsville PG Hub,residential,4,delivered,16,0,0
+2026-03-23,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-23,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-23,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-23,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-23,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-23,D01,DC Northeast Hub,business,3,not_home,1,1,1
+2026-03-23,D01,DC Northeast Hub,residential,3,access_code,1,1,1
+2026-03-23,D01,DC Northeast Hub,residential,3,address_issue,1,1,2
+2026-03-23,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-23,D01,DC Northeast Hub,residential,3,not_home,2,2,2
+2026-03-23,D01,DC Northeast Hub,business,4,delivered,9,0,0
+2026-03-23,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-23,D01,DC Northeast Hub,residential,4,damaged_refused,1,1,1
+2026-03-23,D01,DC Northeast Hub,residential,4,delivered,16,0,0
+2026-03-23,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-23,D02,Arlington Crystal City,business,2,delivered,3,0,0
+2026-03-23,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-23,D02,Arlington Crystal City,business,3,delivered,4,0,0
+2026-03-23,D02,Arlington Crystal City,residential,3,address_issue,2,2,3
+2026-03-23,D02,Arlington Crystal City,residential,3,delivered,13,0,0
+2026-03-23,D02,Arlington Crystal City,business,4,delivered,11,0,0
+2026-03-23,D02,Arlington Crystal City,business,4,not_home,1,1,1
+2026-03-23,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-23,D02,Arlington Crystal City,residential,4,delivered,8,0,0
+2026-03-23,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-23,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-23,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-23,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,business,3,access_code,1,1,2
+2026-03-23,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,business,3,delivered,10,0,0
+2026-03-23,D03,Alexandria Eisenhower,residential,3,address_issue,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,residential,3,damaged_refused,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,residential,3,delivered,11,0,0
+2026-03-23,D03,Alexandria Eisenhower,residential,3,not_home,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,business,4,address_issue,2,2,2
+2026-03-23,D03,Alexandria Eisenhower,business,4,delivered,7,0,0
+2026-03-23,D03,Alexandria Eisenhower,business,4,not_home,1,1,1
+2026-03-23,D03,Alexandria Eisenhower,residential,4,damaged_refused,2,2,4
+2026-03-23,D03,Alexandria Eisenhower,residential,4,delivered,13,0,0
+2026-03-23,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-23,D04,Silver Spring Station,residential,2,delivered,4,0,0
+2026-03-23,D04,Silver Spring Station,residential,2,not_home,2,2,2
+2026-03-23,D04,Silver Spring Station,business,3,delivered,2,0,0
+2026-03-23,D04,Silver Spring Station,residential,3,delivered,4,0,0
+2026-03-23,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-23,D04,Silver Spring Station,business,4,delivered,6,0,0
+2026-03-23,D04,Silver Spring Station,business,4,weather,1,1,1
+2026-03-23,D04,Silver Spring Station,residential,4,delivered,18,0,0
+2026-03-23,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-23,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,2,access_code,1,1,1
+2026-03-23,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,1
+2026-03-23,D05,Tysons Fairfax Center,residential,2,delivered,1,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-23,D05,Tysons Fairfax Center,business,3,access_code,2,2,2
+2026-03-23,D05,Tysons Fairfax Center,business,3,delivered,8,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,3,not_home,3,3,4
+2026-03-23,D05,Tysons Fairfax Center,business,4,address_issue,1,1,1
+2026-03-23,D05,Tysons Fairfax Center,business,4,delivered,15,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,4,delivered,9,0,0
+2026-03-23,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-23,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-23,D06,Hyattsville PG Hub,business,3,address_issue,1,1,2
+2026-03-23,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-23,D06,Hyattsville PG Hub,residential,3,delivered,8,0,0
+2026-03-23,D06,Hyattsville PG Hub,business,4,damaged_refused,1,1,2
+2026-03-23,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-23,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-23,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,2
+2026-03-23,D06,Hyattsville PG Hub,residential,4,damaged_refused,1,1,1
+2026-03-23,D06,Hyattsville PG Hub,residential,4,delivered,6,0,0
+2026-03-23,D06,Hyattsville PG Hub,residential,4,not_home,1,1,2
+2026-03-23,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-24,D01,DC Northeast Hub,business,2,delivered,4,0,0
+2026-03-24,D01,DC Northeast Hub,business,2,weather,1,1,1
+2026-03-24,D01,DC Northeast Hub,residential,2,damaged_refused,1,1,1
+2026-03-24,D01,DC Northeast Hub,residential,2,delivered,6,0,0
+2026-03-24,D01,DC Northeast Hub,business,3,access_code,1,1,2
+2026-03-24,D01,DC Northeast Hub,business,3,address_issue,1,1,2
+2026-03-24,D01,DC Northeast Hub,business,3,delivered,10,0,0
+2026-03-24,D01,DC Northeast Hub,residential,3,delivered,6,0,0
+2026-03-24,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-24,D01,DC Northeast Hub,business,4,damaged_refused,1,1,2
+2026-03-24,D01,DC Northeast Hub,business,4,delivered,5,0,0
+2026-03-24,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-24,D01,DC Northeast Hub,residential,4,delivered,12,0,0
+2026-03-24,D01,DC Northeast Hub,residential,4,not_home,4,4,4
+2026-03-24,D01,DC Northeast Hub,residential,4,weather,1,1,1
+2026-03-24,D02,Arlington Crystal City,business,2,address_issue,1,1,1
+2026-03-24,D02,Arlington Crystal City,business,2,delivered,4,0,0
+2026-03-24,D02,Arlington Crystal City,residential,2,address_issue,2,2,4
+2026-03-24,D02,Arlington Crystal City,residential,2,delivered,2,0,0
+2026-03-24,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-24,D02,Arlington Crystal City,business,3,address_issue,1,1,2
+2026-03-24,D02,Arlington Crystal City,business,3,delivered,6,0,0
+2026-03-24,D02,Arlington Crystal City,business,3,not_home,1,1,1
+2026-03-24,D02,Arlington Crystal City,business,3,weather,1,1,1
+2026-03-24,D02,Arlington Crystal City,residential,3,delivered,6,0,0
+2026-03-24,D02,Arlington Crystal City,residential,3,not_home,3,3,3
+2026-03-24,D02,Arlington Crystal City,business,4,delivered,7,0,0
+2026-03-24,D02,Arlington Crystal City,residential,4,address_issue,3,3,5
+2026-03-24,D02,Arlington Crystal City,residential,4,damaged_refused,1,1,2
+2026-03-24,D02,Arlington Crystal City,residential,4,delivered,6,0,0
+2026-03-24,D02,Arlington Crystal City,residential,4,not_home,3,3,5
+2026-03-24,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,business,2,address_issue,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-24,D03,Alexandria Eisenhower,residential,2,address_issue,2,2,2
+2026-03-24,D03,Alexandria Eisenhower,residential,2,delivered,4,0,0
+2026-03-24,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,business,3,delivered,4,0,0
+2026-03-24,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,residential,3,delivered,5,0,0
+2026-03-24,D03,Alexandria Eisenhower,business,4,delivered,2,0,0
+2026-03-24,D03,Alexandria Eisenhower,business,4,not_home,1,1,1
+2026-03-24,D03,Alexandria Eisenhower,residential,4,delivered,14,0,0
+2026-03-24,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-24,D04,Silver Spring Station,business,2,delivered,4,0,0
+2026-03-24,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-24,D04,Silver Spring Station,residential,3,address_issue,1,1,2
+2026-03-24,D04,Silver Spring Station,residential,3,damaged_refused,1,1,1
+2026-03-24,D04,Silver Spring Station,residential,3,delivered,9,0,0
+2026-03-24,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-24,D04,Silver Spring Station,business,4,delivered,12,0,0
+2026-03-24,D04,Silver Spring Station,business,4,weather,1,1,1
+2026-03-24,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-24,D04,Silver Spring Station,residential,4,damaged_refused,1,1,1
+2026-03-24,D04,Silver Spring Station,residential,4,delivered,14,0,0
+2026-03-24,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-24,D05,Tysons Fairfax Center,residential,2,access_code,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-24,D05,Tysons Fairfax Center,business,3,access_code,2,2,2
+2026-03-24,D05,Tysons Fairfax Center,business,3,delivered,6,0,0
+2026-03-24,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,residential,3,damaged_refused,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,residential,3,delivered,10,0,0
+2026-03-24,D05,Tysons Fairfax Center,residential,3,not_home,2,2,3
+2026-03-24,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,business,4,delivered,16,0,0
+2026-03-24,D05,Tysons Fairfax Center,business,4,not_home,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-24,D05,Tysons Fairfax Center,residential,4,delivered,12,0,0
+2026-03-24,D05,Tysons Fairfax Center,residential,4,not_home,1,1,1
+2026-03-24,D06,Hyattsville PG Hub,business,2,access_code,1,1,2
+2026-03-24,D06,Hyattsville PG Hub,business,2,delivered,4,0,0
+2026-03-24,D06,Hyattsville PG Hub,residential,2,delivered,2,0,0
+2026-03-24,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-24,D06,Hyattsville PG Hub,business,3,address_issue,1,1,1
+2026-03-24,D06,Hyattsville PG Hub,business,3,delivered,10,0,0
+2026-03-24,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,2
+2026-03-24,D06,Hyattsville PG Hub,residential,3,delivered,9,0,0
+2026-03-24,D06,Hyattsville PG Hub,business,4,delivered,5,0,0
+2026-03-24,D06,Hyattsville PG Hub,residential,4,address_issue,2,2,2
+2026-03-24,D06,Hyattsville PG Hub,residential,4,delivered,12,0,0
+2026-03-24,D06,Hyattsville PG Hub,residential,4,not_home,2,2,2
+2026-03-25,D01,DC Northeast Hub,business,2,address_issue,1,1,1
+2026-03-25,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-25,D01,DC Northeast Hub,business,2,not_home,1,1,1
+2026-03-25,D01,DC Northeast Hub,residential,2,delivered,2,0,0
+2026-03-25,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-25,D01,DC Northeast Hub,business,3,access_code,1,1,1
+2026-03-25,D01,DC Northeast Hub,business,3,address_issue,1,1,2
+2026-03-25,D01,DC Northeast Hub,business,3,delivered,11,0,0
+2026-03-25,D01,DC Northeast Hub,residential,3,delivered,11,0,0
+2026-03-25,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-25,D01,DC Northeast Hub,business,4,delivered,12,0,0
+2026-03-25,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-25,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-25,D01,DC Northeast Hub,residential,4,delivered,7,0,0
+2026-03-25,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-25,D02,Arlington Crystal City,business,2,delivered,3,0,0
+2026-03-25,D02,Arlington Crystal City,residential,2,delivered,5,0,0
+2026-03-25,D02,Arlington Crystal City,residential,2,not_home,3,3,3
+2026-03-25,D02,Arlington Crystal City,business,3,access_code,1,1,2
+2026-03-25,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-25,D02,Arlington Crystal City,residential,3,address_issue,1,1,2
+2026-03-25,D02,Arlington Crystal City,residential,3,delivered,5,0,0
+2026-03-25,D02,Arlington Crystal City,business,4,delivered,13,0,0
+2026-03-25,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-25,D02,Arlington Crystal City,residential,4,delivered,11,0,0
+2026-03-25,D03,Alexandria Eisenhower,business,2,delivered,4,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,2,delivered,3,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-25,D03,Alexandria Eisenhower,business,3,damaged_refused,1,1,2
+2026-03-25,D03,Alexandria Eisenhower,business,3,delivered,6,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,3,delivered,7,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,3,not_home,2,2,3
+2026-03-25,D03,Alexandria Eisenhower,business,4,delivered,9,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-25,D03,Alexandria Eisenhower,residential,4,delivered,10,0,0
+2026-03-25,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-25,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-25,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-25,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-25,D04,Silver Spring Station,business,3,delivered,6,0,0
+2026-03-25,D04,Silver Spring Station,residential,3,address_issue,2,2,2
+2026-03-25,D04,Silver Spring Station,residential,3,delivered,13,0,0
+2026-03-25,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-25,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-25,D04,Silver Spring Station,business,4,delivered,5,0,0
+2026-03-25,D04,Silver Spring Station,residential,4,delivered,16,0,0
+2026-03-25,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-25,D05,Tysons Fairfax Center,business,2,delivered,2,0,0
+2026-03-25,D05,Tysons Fairfax Center,residential,2,delivered,1,0,0
+2026-03-25,D05,Tysons Fairfax Center,business,3,delivered,19,0,0
+2026-03-25,D05,Tysons Fairfax Center,residential,3,delivered,5,0,0
+2026-03-25,D05,Tysons Fairfax Center,residential,3,not_home,1,1,1
+2026-03-25,D05,Tysons Fairfax Center,business,4,delivered,11,0,0
+2026-03-25,D05,Tysons Fairfax Center,residential,4,access_code,1,1,1
+2026-03-25,D05,Tysons Fairfax Center,residential,4,delivered,6,0,0
+2026-03-25,D05,Tysons Fairfax Center,residential,4,not_home,2,2,3
+2026-03-25,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-25,D06,Hyattsville PG Hub,residential,2,delivered,4,0,0
+2026-03-25,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-25,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-25,D06,Hyattsville PG Hub,residential,3,access_code,1,1,1
+2026-03-25,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-25,D06,Hyattsville PG Hub,residential,3,delivered,5,0,0
+2026-03-25,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-25,D06,Hyattsville PG Hub,residential,4,delivered,11,0,0
+2026-03-25,D06,Hyattsville PG Hub,residential,4,not_home,2,2,2
+2026-03-26,D01,DC Northeast Hub,business,2,delivered,2,0,0
+2026-03-26,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-26,D01,DC Northeast Hub,business,3,delivered,11,0,0
+2026-03-26,D01,DC Northeast Hub,residential,3,delivered,8,0,0
+2026-03-26,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-26,D01,DC Northeast Hub,business,4,delivered,12,0,0
+2026-03-26,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-26,D01,DC Northeast Hub,residential,4,delivered,5,0,0
+2026-03-26,D02,Arlington Crystal City,business,2,not_home,1,1,1
+2026-03-26,D02,Arlington Crystal City,business,2,weather,1,1,1
+2026-03-26,D02,Arlington Crystal City,residential,2,delivered,6,0,0
+2026-03-26,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-26,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-26,D02,Arlington Crystal City,residential,3,address_issue,1,1,1
+2026-03-26,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-26,D02,Arlington Crystal City,residential,3,not_home,2,2,2
+2026-03-26,D02,Arlington Crystal City,business,4,access_code,1,1,1
+2026-03-26,D02,Arlington Crystal City,business,4,delivered,8,0,0
+2026-03-26,D02,Arlington Crystal City,residential,4,delivered,11,0,0
+2026-03-26,D02,Arlington Crystal City,residential,4,not_home,1,1,1
+2026-03-26,D03,Alexandria Eisenhower,business,2,access_code,2,2,3
+2026-03-26,D03,Alexandria Eisenhower,business,2,delivered,4,0,0
+2026-03-26,D03,Alexandria Eisenhower,residential,2,delivered,4,0,0
+2026-03-26,D03,Alexandria Eisenhower,business,3,delivered,2,0,0
+2026-03-26,D03,Alexandria Eisenhower,residential,3,delivered,6,0,0
+2026-03-26,D03,Alexandria Eisenhower,residential,3,not_home,2,2,3
+2026-03-26,D03,Alexandria Eisenhower,business,4,delivered,19,0,0
+2026-03-26,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-26,D03,Alexandria Eisenhower,residential,4,delivered,4,0,0
+2026-03-26,D03,Alexandria Eisenhower,residential,4,weather,1,1,1
+2026-03-26,D04,Silver Spring Station,business,2,access_code,1,1,1
+2026-03-26,D04,Silver Spring Station,business,2,delivered,4,0,0
+2026-03-26,D04,Silver Spring Station,residential,2,damaged_refused,1,1,2
+2026-03-26,D04,Silver Spring Station,residential,2,delivered,1,0,0
+2026-03-26,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-26,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-26,D04,Silver Spring Station,residential,3,delivered,11,0,0
+2026-03-26,D04,Silver Spring Station,business,4,access_code,2,2,3
+2026-03-26,D04,Silver Spring Station,business,4,delivered,7,0,0
+2026-03-26,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-26,D04,Silver Spring Station,residential,4,delivered,13,0,0
+2026-03-26,D04,Silver Spring Station,residential,4,not_home,2,2,2
+2026-03-26,D04,Silver Spring Station,residential,4,weather,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,2,not_home,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,business,3,access_code,2,2,2
+2026-03-26,D05,Tysons Fairfax Center,business,3,address_issue,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,business,3,damaged_refused,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,business,3,delivered,12,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,3,address_issue,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,residential,3,delivered,6,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-26,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,business,4,delivered,13,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-26,D05,Tysons Fairfax Center,residential,4,delivered,12,0,0
+2026-03-26,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-26,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-26,D06,Hyattsville PG Hub,business,2,not_home,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,residential,2,access_code,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,residential,2,address_issue,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,residential,2,delivered,6,0,0
+2026-03-26,D06,Hyattsville PG Hub,business,3,delivered,13,0,0
+2026-03-26,D06,Hyattsville PG Hub,residential,3,delivered,9,0,0
+2026-03-26,D06,Hyattsville PG Hub,residential,3,not_home,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,business,4,access_code,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,business,4,address_issue,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,business,4,delivered,9,0,0
+2026-03-26,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-26,D06,Hyattsville PG Hub,residential,4,delivered,10,0,0
+2026-03-26,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-27,D01,DC Northeast Hub,business,2,delivered,1,0,0
+2026-03-27,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-27,D01,DC Northeast Hub,business,3,delivered,5,0,0
+2026-03-27,D01,DC Northeast Hub,residential,3,delivered,13,0,0
+2026-03-27,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-27,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-27,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-27,D01,DC Northeast Hub,residential,4,delivered,10,0,0
+2026-03-27,D01,DC Northeast Hub,residential,4,not_home,2,2,3
+2026-03-27,D02,Arlington Crystal City,business,2,delivered,1,0,0
+2026-03-27,D02,Arlington Crystal City,residential,2,delivered,3,0,0
+2026-03-27,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-27,D02,Arlington Crystal City,business,3,delivered,6,0,0
+2026-03-27,D02,Arlington Crystal City,business,3,not_home,1,1,2
+2026-03-27,D02,Arlington Crystal City,residential,3,delivered,5,0,0
+2026-03-27,D02,Arlington Crystal City,residential,3,not_home,4,4,4
+2026-03-27,D02,Arlington Crystal City,business,4,delivered,10,0,0
+2026-03-27,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-27,D02,Arlington Crystal City,residential,4,delivered,15,0,0
+2026-03-27,D02,Arlington Crystal City,residential,4,not_home,1,1,1
+2026-03-27,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,2,delivered,4,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,2,not_home,2,2,2
+2026-03-27,D03,Alexandria Eisenhower,business,3,delivered,5,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,3,address_issue,1,1,1
+2026-03-27,D03,Alexandria Eisenhower,residential,3,delivered,4,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,3,not_home,2,2,2
+2026-03-27,D03,Alexandria Eisenhower,business,4,delivered,11,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,2
+2026-03-27,D03,Alexandria Eisenhower,residential,4,delivered,16,0,0
+2026-03-27,D03,Alexandria Eisenhower,residential,4,not_home,1,1,1
+2026-03-27,D04,Silver Spring Station,business,2,access_code,1,1,2
+2026-03-27,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-27,D04,Silver Spring Station,residential,2,address_issue,2,2,2
+2026-03-27,D04,Silver Spring Station,residential,2,delivered,5,0,0
+2026-03-27,D04,Silver Spring Station,business,3,delivered,9,0,0
+2026-03-27,D04,Silver Spring Station,residential,3,delivered,10,0,0
+2026-03-27,D04,Silver Spring Station,business,4,delivered,6,0,0
+2026-03-27,D04,Silver Spring Station,residential,4,access_code,1,1,1
+2026-03-27,D04,Silver Spring Station,residential,4,address_issue,1,1,2
+2026-03-27,D04,Silver Spring Station,residential,4,delivered,10,0,0
+2026-03-27,D04,Silver Spring Station,residential,4,not_home,1,1,2
+2026-03-27,D05,Tysons Fairfax Center,business,2,access_code,1,1,2
+2026-03-27,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-27,D05,Tysons Fairfax Center,residential,2,delivered,1,0,0
+2026-03-27,D05,Tysons Fairfax Center,residential,2,not_home,2,2,2
+2026-03-27,D05,Tysons Fairfax Center,business,3,access_code,2,2,2
+2026-03-27,D05,Tysons Fairfax Center,business,3,address_issue,1,1,1
+2026-03-27,D05,Tysons Fairfax Center,business,3,delivered,11,0,0
+2026-03-27,D05,Tysons Fairfax Center,residential,3,damaged_refused,1,1,2
+2026-03-27,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-27,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-27,D05,Tysons Fairfax Center,business,4,address_issue,1,1,2
+2026-03-27,D05,Tysons Fairfax Center,business,4,delivered,15,0,0
+2026-03-27,D05,Tysons Fairfax Center,residential,4,delivered,7,0,0
+2026-03-27,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,2,delivered,4,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-27,D06,Hyattsville PG Hub,business,3,delivered,3,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-27,D06,Hyattsville PG Hub,residential,3,delivered,10,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,3,not_home,3,3,3
+2026-03-27,D06,Hyattsville PG Hub,business,4,delivered,6,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,4,delivered,16,0,0
+2026-03-27,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-27,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-28,D01,DC Northeast Hub,business,2,access_code,2,2,3
+2026-03-28,D01,DC Northeast Hub,business,2,delivered,2,0,0
+2026-03-28,D01,DC Northeast Hub,business,2,not_home,1,1,1
+2026-03-28,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-28,D01,DC Northeast Hub,residential,2,not_home,3,3,5
+2026-03-28,D01,DC Northeast Hub,business,3,delivered,7,0,0
+2026-03-28,D01,DC Northeast Hub,residential,3,address_issue,2,2,2
+2026-03-28,D01,DC Northeast Hub,residential,3,delivered,3,0,0
+2026-03-28,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-28,D01,DC Northeast Hub,business,4,delivered,11,0,0
+2026-03-28,D01,DC Northeast Hub,residential,4,delivered,14,0,0
+2026-03-28,D02,Arlington Crystal City,residential,2,address_issue,1,1,2
+2026-03-28,D02,Arlington Crystal City,residential,2,delivered,2,0,0
+2026-03-28,D02,Arlington Crystal City,residential,2,not_home,1,1,2
+2026-03-28,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-28,D02,Arlington Crystal City,residential,3,address_issue,1,1,1
+2026-03-28,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-28,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-28,D02,Arlington Crystal City,business,4,address_issue,1,1,2
+2026-03-28,D02,Arlington Crystal City,business,4,delivered,11,0,0
+2026-03-28,D02,Arlington Crystal City,residential,4,delivered,14,0,0
+2026-03-28,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-28,D03,Alexandria Eisenhower,business,2,address_issue,1,1,1
+2026-03-28,D03,Alexandria Eisenhower,business,2,delivered,1,0,0
+2026-03-28,D03,Alexandria Eisenhower,residential,2,delivered,5,0,0
+2026-03-28,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-28,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-28,D03,Alexandria Eisenhower,business,3,delivered,8,0,0
+2026-03-28,D03,Alexandria Eisenhower,residential,3,delivered,7,0,0
+2026-03-28,D03,Alexandria Eisenhower,business,4,access_code,2,2,2
+2026-03-28,D03,Alexandria Eisenhower,business,4,delivered,11,0,0
+2026-03-28,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-28,D03,Alexandria Eisenhower,residential,4,damaged_refused,1,1,1
+2026-03-28,D03,Alexandria Eisenhower,residential,4,delivered,9,0,0
+2026-03-28,D04,Silver Spring Station,business,2,delivered,1,0,0
+2026-03-28,D04,Silver Spring Station,residential,2,delivered,1,0,0
+2026-03-28,D04,Silver Spring Station,residential,2,not_home,2,2,2
+2026-03-28,D04,Silver Spring Station,business,3,delivered,3,0,0
+2026-03-28,D04,Silver Spring Station,residential,3,damaged_refused,1,1,2
+2026-03-28,D04,Silver Spring Station,residential,3,delivered,6,0,0
+2026-03-28,D04,Silver Spring Station,residential,3,not_home,2,2,2
+2026-03-28,D04,Silver Spring Station,business,4,delivered,7,0,0
+2026-03-28,D04,Silver Spring Station,residential,4,delivered,21,0,0
+2026-03-28,D05,Tysons Fairfax Center,business,2,access_code,1,1,1
+2026-03-28,D05,Tysons Fairfax Center,business,2,damaged_refused,1,1,1
+2026-03-28,D05,Tysons Fairfax Center,business,2,delivered,4,0,0
+2026-03-28,D05,Tysons Fairfax Center,residential,2,access_code,1,1,2
+2026-03-28,D05,Tysons Fairfax Center,residential,2,address_issue,1,1,2
+2026-03-28,D05,Tysons Fairfax Center,residential,2,delivered,2,0,0
+2026-03-28,D05,Tysons Fairfax Center,business,3,address_issue,2,2,2
+2026-03-28,D05,Tysons Fairfax Center,business,3,delivered,10,0,0
+2026-03-28,D05,Tysons Fairfax Center,residential,3,delivered,4,0,0
+2026-03-28,D05,Tysons Fairfax Center,residential,3,not_home,2,2,3
+2026-03-28,D05,Tysons Fairfax Center,business,4,access_code,1,1,2
+2026-03-28,D05,Tysons Fairfax Center,business,4,delivered,13,0,0
+2026-03-28,D05,Tysons Fairfax Center,residential,4,delivered,7,0,0
+2026-03-28,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-28,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-28,D06,Hyattsville PG Hub,residential,2,delivered,5,0,0
+2026-03-28,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-28,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-28,D06,Hyattsville PG Hub,business,3,delivered,9,0,0
+2026-03-28,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-28,D06,Hyattsville PG Hub,residential,3,delivered,9,0,0
+2026-03-28,D06,Hyattsville PG Hub,business,4,delivered,10,0,0
+2026-03-28,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,1
+2026-03-28,D06,Hyattsville PG Hub,residential,4,delivered,7,0,0
+2026-03-28,D06,Hyattsville PG Hub,residential,4,weather,1,1,1
+2026-03-29,D01,DC Northeast Hub,business,2,address_issue,1,1,1
+2026-03-29,D01,DC Northeast Hub,business,2,delivered,2,0,0
+2026-03-29,D01,DC Northeast Hub,residential,2,delivered,1,0,0
+2026-03-29,D01,DC Northeast Hub,residential,2,not_home,3,3,3
+2026-03-29,D01,DC Northeast Hub,business,3,delivered,7,0,0
+2026-03-29,D01,DC Northeast Hub,residential,3,damaged_refused,1,1,1
+2026-03-29,D01,DC Northeast Hub,residential,3,delivered,11,0,0
+2026-03-29,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-29,D01,DC Northeast Hub,business,4,damaged_refused,1,1,1
+2026-03-29,D01,DC Northeast Hub,business,4,delivered,10,0,0
+2026-03-29,D01,DC Northeast Hub,residential,4,delivered,11,0,0
+2026-03-29,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-29,D02,Arlington Crystal City,business,2,delivered,4,0,0
+2026-03-29,D02,Arlington Crystal City,residential,2,delivered,1,0,0
+2026-03-29,D02,Arlington Crystal City,residential,2,not_home,1,1,1
+2026-03-29,D02,Arlington Crystal City,business,3,address_issue,1,1,1
+2026-03-29,D02,Arlington Crystal City,business,3,delivered,7,0,0
+2026-03-29,D02,Arlington Crystal City,residential,3,delivered,6,0,0
+2026-03-29,D02,Arlington Crystal City,residential,3,not_home,3,3,4
+2026-03-29,D02,Arlington Crystal City,business,4,damaged_refused,1,1,1
+2026-03-29,D02,Arlington Crystal City,business,4,delivered,10,0,0
+2026-03-29,D02,Arlington Crystal City,residential,4,access_code,1,1,1
+2026-03-29,D02,Arlington Crystal City,residential,4,address_issue,2,2,3
+2026-03-29,D02,Arlington Crystal City,residential,4,delivered,12,0,0
+2026-03-29,D03,Alexandria Eisenhower,business,2,delivered,2,0,0
+2026-03-29,D03,Alexandria Eisenhower,residential,2,damaged_refused,1,1,1
+2026-03-29,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-29,D03,Alexandria Eisenhower,residential,2,not_home,2,2,2
+2026-03-29,D03,Alexandria Eisenhower,business,3,delivered,11,0,0
+2026-03-29,D03,Alexandria Eisenhower,business,3,not_home,1,1,1
+2026-03-29,D03,Alexandria Eisenhower,residential,3,delivered,14,0,0
+2026-03-29,D03,Alexandria Eisenhower,residential,3,not_home,3,3,3
+2026-03-29,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-29,D03,Alexandria Eisenhower,business,4,delivered,8,0,0
+2026-03-29,D03,Alexandria Eisenhower,residential,4,delivered,13,0,0
+2026-03-29,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-29,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-29,D04,Silver Spring Station,business,2,not_home,1,1,2
+2026-03-29,D04,Silver Spring Station,residential,2,address_issue,1,1,1
+2026-03-29,D04,Silver Spring Station,residential,2,delivered,2,0,0
+2026-03-29,D04,Silver Spring Station,business,3,delivered,5,0,0
+2026-03-29,D04,Silver Spring Station,residential,3,address_issue,2,2,2
+2026-03-29,D04,Silver Spring Station,residential,3,delivered,8,0,0
+2026-03-29,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-29,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-29,D04,Silver Spring Station,business,4,weather,1,1,1
+2026-03-29,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-29,D04,Silver Spring Station,residential,4,damaged_refused,1,1,1
+2026-03-29,D04,Silver Spring Station,residential,4,delivered,11,0,0
+2026-03-29,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-29,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-29,D05,Tysons Fairfax Center,business,3,delivered,5,0,0
+2026-03-29,D05,Tysons Fairfax Center,residential,3,damaged_refused,1,1,1
+2026-03-29,D05,Tysons Fairfax Center,residential,3,delivered,8,0,0
+2026-03-29,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-29,D05,Tysons Fairfax Center,business,4,access_code,2,2,3
+2026-03-29,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,2
+2026-03-29,D05,Tysons Fairfax Center,business,4,delivered,12,0,0
+2026-03-29,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-29,D05,Tysons Fairfax Center,residential,4,damaged_refused,1,1,2
+2026-03-29,D05,Tysons Fairfax Center,residential,4,delivered,15,0,0
+2026-03-29,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-29,D06,Hyattsville PG Hub,business,2,delivered,2,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,2,access_code,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,residential,2,delivered,3,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,2,not_home,2,2,2
+2026-03-29,D06,Hyattsville PG Hub,residential,2,weather,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,business,3,access_code,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,business,3,delivered,5,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,3,access_code,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,residential,3,delivered,7,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,3,not_home,4,4,4
+2026-03-29,D06,Hyattsville PG Hub,residential,3,weather,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,business,4,address_issue,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,business,4,delivered,7,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,4,access_code,1,1,1
+2026-03-29,D06,Hyattsville PG Hub,residential,4,delivered,13,0,0
+2026-03-29,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-30,D01,DC Northeast Hub,business,2,delivered,2,0,0
+2026-03-30,D01,DC Northeast Hub,residential,2,delivered,3,0,0
+2026-03-30,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-30,D01,DC Northeast Hub,business,3,delivered,6,0,0
+2026-03-30,D01,DC Northeast Hub,residential,3,delivered,5,0,0
+2026-03-30,D01,DC Northeast Hub,business,4,address_issue,1,1,1
+2026-03-30,D01,DC Northeast Hub,business,4,delivered,14,0,0
+2026-03-30,D01,DC Northeast Hub,residential,4,address_issue,2,2,2
+2026-03-30,D01,DC Northeast Hub,residential,4,delivered,9,0,0
+2026-03-30,D01,DC Northeast Hub,residential,4,not_home,1,1,1
+2026-03-30,D02,Arlington Crystal City,business,2,delivered,2,0,0
+2026-03-30,D02,Arlington Crystal City,business,2,not_home,1,1,1
+2026-03-30,D02,Arlington Crystal City,residential,2,address_issue,1,1,1
+2026-03-30,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-30,D02,Arlington Crystal City,business,3,damaged_refused,1,1,1
+2026-03-30,D02,Arlington Crystal City,business,3,delivered,5,0,0
+2026-03-30,D02,Arlington Crystal City,residential,3,delivered,8,0,0
+2026-03-30,D02,Arlington Crystal City,residential,3,weather,1,1,1
+2026-03-30,D02,Arlington Crystal City,business,4,delivered,11,0,0
+2026-03-30,D02,Arlington Crystal City,residential,4,delivered,9,0,0
+2026-03-30,D02,Arlington Crystal City,residential,4,not_home,2,2,2
+2026-03-30,D02,Arlington Crystal City,residential,4,weather,2,2,2
+2026-03-30,D03,Alexandria Eisenhower,residential,2,address_issue,1,1,1
+2026-03-30,D03,Alexandria Eisenhower,residential,2,delivered,2,0,0
+2026-03-30,D03,Alexandria Eisenhower,residential,2,not_home,1,1,2
+2026-03-30,D03,Alexandria Eisenhower,business,3,access_code,1,1,2
+2026-03-30,D03,Alexandria Eisenhower,business,3,delivered,14,0,0
+2026-03-30,D03,Alexandria Eisenhower,residential,3,delivered,4,0,0
+2026-03-30,D03,Alexandria Eisenhower,residential,3,not_home,2,2,3
+2026-03-30,D03,Alexandria Eisenhower,business,4,address_issue,1,1,2
+2026-03-30,D03,Alexandria Eisenhower,business,4,delivered,7,0,0
+2026-03-30,D03,Alexandria Eisenhower,residential,4,address_issue,1,1,1
+2026-03-30,D03,Alexandria Eisenhower,residential,4,delivered,10,0,0
+2026-03-30,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-30,D04,Silver Spring Station,business,2,address_issue,1,1,1
+2026-03-30,D04,Silver Spring Station,business,2,delivered,2,0,0
+2026-03-30,D04,Silver Spring Station,residential,2,delivered,5,0,0
+2026-03-30,D04,Silver Spring Station,residential,2,not_home,1,1,1
+2026-03-30,D04,Silver Spring Station,business,3,delivered,7,0,0
+2026-03-30,D04,Silver Spring Station,residential,3,address_issue,1,1,1
+2026-03-30,D04,Silver Spring Station,residential,3,delivered,8,0,0
+2026-03-30,D04,Silver Spring Station,residential,3,not_home,1,1,1
+2026-03-30,D04,Silver Spring Station,business,4,access_code,1,1,1
+2026-03-30,D04,Silver Spring Station,business,4,delivered,8,0,0
+2026-03-30,D04,Silver Spring Station,business,4,not_home,1,1,1
+2026-03-30,D04,Silver Spring Station,residential,4,address_issue,1,1,1
+2026-03-30,D04,Silver Spring Station,residential,4,delivered,14,0,0
+2026-03-30,D04,Silver Spring Station,residential,4,not_home,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,business,2,address_issue,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-30,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-30,D05,Tysons Fairfax Center,residential,2,not_home,2,2,2
+2026-03-30,D05,Tysons Fairfax Center,business,3,access_code,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,business,3,address_issue,1,1,2
+2026-03-30,D05,Tysons Fairfax Center,business,3,delivered,11,0,0
+2026-03-30,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,residential,3,delivered,6,0,0
+2026-03-30,D05,Tysons Fairfax Center,business,4,access_code,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,business,4,delivered,10,0,0
+2026-03-30,D05,Tysons Fairfax Center,residential,4,address_issue,1,1,1
+2026-03-30,D05,Tysons Fairfax Center,residential,4,delivered,12,0,0
+2026-03-30,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-30,D06,Hyattsville PG Hub,residential,2,delivered,2,0,0
+2026-03-30,D06,Hyattsville PG Hub,residential,2,not_home,3,3,3
+2026-03-30,D06,Hyattsville PG Hub,business,3,delivered,6,0,0
+2026-03-30,D06,Hyattsville PG Hub,residential,3,delivered,7,0,0
+2026-03-30,D06,Hyattsville PG Hub,business,4,damaged_refused,1,1,1
+2026-03-30,D06,Hyattsville PG Hub,business,4,delivered,11,0,0
+2026-03-30,D06,Hyattsville PG Hub,residential,4,address_issue,1,1,2
+2026-03-30,D06,Hyattsville PG Hub,residential,4,delivered,11,0,0
+2026-03-30,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
+2026-03-31,D01,DC Northeast Hub,business,2,address_issue,1,1,1
+2026-03-31,D01,DC Northeast Hub,business,2,delivered,3,0,0
+2026-03-31,D01,DC Northeast Hub,residential,2,address_issue,1,1,1
+2026-03-31,D01,DC Northeast Hub,residential,2,damaged_refused,1,1,2
+2026-03-31,D01,DC Northeast Hub,residential,2,delivered,4,0,0
+2026-03-31,D01,DC Northeast Hub,residential,2,not_home,1,1,1
+2026-03-31,D01,DC Northeast Hub,business,3,delivered,3,0,0
+2026-03-31,D01,DC Northeast Hub,residential,3,delivered,7,0,0
+2026-03-31,D01,DC Northeast Hub,residential,3,not_home,1,1,1
+2026-03-31,D01,DC Northeast Hub,business,4,access_code,1,1,1
+2026-03-31,D01,DC Northeast Hub,business,4,delivered,18,0,0
+2026-03-31,D01,DC Northeast Hub,business,4,not_home,1,1,1
+2026-03-31,D01,DC Northeast Hub,residential,4,address_issue,1,1,1
+2026-03-31,D01,DC Northeast Hub,residential,4,delivered,15,0,0
+2026-03-31,D01,DC Northeast Hub,residential,4,not_home,3,3,3
+2026-03-31,D02,Arlington Crystal City,business,2,access_code,1,1,2
+2026-03-31,D02,Arlington Crystal City,residential,2,delivered,4,0,0
+2026-03-31,D02,Arlington Crystal City,business,3,access_code,1,1,1
+2026-03-31,D02,Arlington Crystal City,business,3,delivered,11,0,0
+2026-03-31,D02,Arlington Crystal City,residential,3,delivered,9,0,0
+2026-03-31,D02,Arlington Crystal City,residential,3,not_home,1,1,1
+2026-03-31,D02,Arlington Crystal City,residential,3,weather,1,1,1
+2026-03-31,D02,Arlington Crystal City,business,4,delivered,10,0,0
+2026-03-31,D02,Arlington Crystal City,residential,4,address_issue,1,1,1
+2026-03-31,D02,Arlington Crystal City,residential,4,delivered,12,0,0
+2026-03-31,D02,Arlington Crystal City,residential,4,not_home,1,1,2
+2026-03-31,D03,Alexandria Eisenhower,business,2,access_code,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,business,2,delivered,3,0,0
+2026-03-31,D03,Alexandria Eisenhower,residential,2,delivered,1,0,0
+2026-03-31,D03,Alexandria Eisenhower,residential,2,not_home,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,business,3,address_issue,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,business,3,delivered,6,0,0
+2026-03-31,D03,Alexandria Eisenhower,business,3,not_home,1,1,2
+2026-03-31,D03,Alexandria Eisenhower,residential,3,delivered,9,0,0
+2026-03-31,D03,Alexandria Eisenhower,business,4,access_code,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,business,4,delivered,10,0,0
+2026-03-31,D03,Alexandria Eisenhower,business,4,not_home,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,residential,4,access_code,1,1,1
+2026-03-31,D03,Alexandria Eisenhower,residential,4,delivered,10,0,0
+2026-03-31,D03,Alexandria Eisenhower,residential,4,not_home,2,2,2
+2026-03-31,D04,Silver Spring Station,business,2,access_code,1,1,1
+2026-03-31,D04,Silver Spring Station,business,2,delivered,3,0,0
+2026-03-31,D04,Silver Spring Station,residential,2,delivered,3,0,0
+2026-03-31,D04,Silver Spring Station,business,3,delivered,4,0,0
+2026-03-31,D04,Silver Spring Station,residential,3,delivered,9,0,0
+2026-03-31,D04,Silver Spring Station,business,4,access_code,1,1,2
+2026-03-31,D04,Silver Spring Station,business,4,address_issue,1,1,1
+2026-03-31,D04,Silver Spring Station,business,4,delivered,11,0,0
+2026-03-31,D04,Silver Spring Station,residential,4,delivered,12,0,0
+2026-03-31,D04,Silver Spring Station,residential,4,not_home,1,1,1
+2026-03-31,D05,Tysons Fairfax Center,business,2,address_issue,1,1,1
+2026-03-31,D05,Tysons Fairfax Center,business,2,delivered,3,0,0
+2026-03-31,D05,Tysons Fairfax Center,residential,2,delivered,3,0,0
+2026-03-31,D05,Tysons Fairfax Center,residential,2,not_home,2,2,2
+2026-03-31,D05,Tysons Fairfax Center,business,3,damaged_refused,1,1,2
+2026-03-31,D05,Tysons Fairfax Center,business,3,delivered,13,0,0
+2026-03-31,D05,Tysons Fairfax Center,residential,3,access_code,1,1,1
+2026-03-31,D05,Tysons Fairfax Center,residential,3,delivered,7,0,0
+2026-03-31,D05,Tysons Fairfax Center,residential,3,not_home,2,2,2
+2026-03-31,D05,Tysons Fairfax Center,business,4,access_code,1,1,2
+2026-03-31,D05,Tysons Fairfax Center,business,4,damaged_refused,1,1,1
+2026-03-31,D05,Tysons Fairfax Center,business,4,delivered,9,0,0
+2026-03-31,D05,Tysons Fairfax Center,business,4,not_home,1,1,2
+2026-03-31,D05,Tysons Fairfax Center,residential,4,delivered,9,0,0
+2026-03-31,D05,Tysons Fairfax Center,residential,4,not_home,2,2,2
+2026-03-31,D06,Hyattsville PG Hub,business,2,delivered,1,0,0
+2026-03-31,D06,Hyattsville PG Hub,residential,2,delivered,1,0,0
+2026-03-31,D06,Hyattsville PG Hub,residential,2,not_home,1,1,1
+2026-03-31,D06,Hyattsville PG Hub,business,3,delivered,8,0,0
+2026-03-31,D06,Hyattsville PG Hub,residential,3,address_issue,1,1,1
+2026-03-31,D06,Hyattsville PG Hub,residential,3,delivered,7,0,0
+2026-03-31,D06,Hyattsville PG Hub,business,4,delivered,16,0,0
+2026-03-31,D06,Hyattsville PG Hub,residential,4,address_issue,2,2,2
+2026-03-31,D06,Hyattsville PG Hub,residential,4,delivered,16,0,0
+2026-03-31,D06,Hyattsville PG Hub,residential,4,not_home,1,1,1
